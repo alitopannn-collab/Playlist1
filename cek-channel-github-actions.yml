@@ -1,0 +1,40 @@
+# Cek kesehatan channel otomatis di GitHub Actions.
+#
+# Pemasangan di repo Anda:
+#   1. Taruh cek_channel.py dan playlist_merged.json di root repo
+#      (atau sesuaikan path di langkah "Jalankan pengecekan channel" di bawah).
+#   2. Simpan file ini sebagai .github/workflows/cek-channel.yml
+#   3. Tab Actions -> "Cek Kesehatan Channel" bisa dijalankan manual
+#      (Run workflow) dan akan jalan otomatis tiap hari.
+#
+# Hasil: laporan.md diunggah sebagai artefak; jika ada channel mati dan
+# --strict aktif, job ditandai merah supaya langsung terlihat.
+
+name: Cek Kesehatan Channel
+
+on:
+  schedule:
+    - cron: "0 3 * * *"        # tiap hari 03:00 UTC = 10:00 WIB
+  workflow_dispatch: {}        # tombol "Run workflow" manual di tab Actions
+
+jobs:
+  cek-channel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Jalankan pengecekan channel
+        run: |
+          python cek_channel.py playlist_merged.json --laporan laporan.md --strict
+        # Hapus --strict jika tidak ingin job merah saat ada channel mati.
+
+      - name: Simpan laporan sebagai artefak
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: laporan-channel
+          path: laporan.md
