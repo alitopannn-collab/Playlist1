@@ -5,14 +5,14 @@
       "name": "ANTV",
       "category": "1 Indonesia",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net",
+      "stream_url": "",
       "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
         {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net",
+          "stream_url": "",
           "user_agent": "",
           "referer": "",
           "headers": "",
@@ -304,7 +304,7 @@
           "drm_id": ""
         },
         {
-          "stream_url": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
+          "stream_url": "",
           "user_agent": "",
           "referer": "",
           "headers": "",
