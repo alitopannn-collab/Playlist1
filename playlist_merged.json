@@ -1,33 +1,7 @@
 {
   "drm": [],
   "channels": [
-    {
-      "name": "ANTV",
-      "category": "1 Indonesia",
-      "logo_url": "",
-      "stream_url": "https://astatv.karaa.web.id/api/s/8.m3u8",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
         {
-          "stream_url": "",
-          "user_agent": "",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8",
-          "user_agent": "",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
       "name": "Berita Satu",
       "category": "1 Indonesia",
       "logo_url": "",
@@ -283,7 +257,7 @@
       "name": "iNews",
       "category": "1 Indonesia",
       "logo_url": "",
-      "stream_url": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
+      "stream_url": "https://proxy-v.rctiplus.id/live/web/inews/index.m3u8",
       "user_agent": "",
       "referer": "",
       "headers": "",
