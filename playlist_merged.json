@@ -95,17 +95,6 @@
       "backup_streams": []
     },
     {
-      "name": "iNews",
-      "category": "1 Nasional",
-      "logo_url": "",
-      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
       "name": "Kompas TV",
       "category": "1 Nasional",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Kompas_TV_2017.svg/512px-Kompas_TV_2017.svg.png",
