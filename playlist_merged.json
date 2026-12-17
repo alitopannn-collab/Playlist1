@@ -2,378 +2,32 @@
   "drm": [],
   "channels": [
     {
-      "name": "ANTV",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/ANTV_logo.svg/512px-ANTV_logo.svg.png",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/QU5UVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "Berita Satu",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BTV_Indonesia_logo.svg/512px-BTV_Indonesia_logo.svg.png",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/QmVyaXRhIFNhdHU/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "BTV",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BTV_Indonesia_logo.svg/512px-BTV_Indonesia_logo.svg.png",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/btv/index.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/QlRWIENoYW5uZWw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "CNBC Indonesia",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/CNBC_logo.svg/512px-CNBC_logo.svg.png",
-      "stream_url": "https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q05CQy1JbmRvbmVzaWE/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "CNN Indonesia",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/512px-CNN.svg.png",
-      "stream_url": "https://video.detik.com/livecnn/smil:cnntv.smil/playlist.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q05OaS1teQ/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "GTV",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/GTV_2017.svg/512px-GTV_2017.svg.png",
-      "stream_url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/R1RWLUNIQU5ORUw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "IDX Channel",
-      "category": "Indonesia",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/idx/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Indosiar",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Indosiar_2015.svg/512px-Indosiar_2015.svg.png",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SW5kb3NpYXI/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "iNews",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/INews.svg/512px-INews.svg.png",
-      "stream_url": "https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Kompas TV",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Kompas_TV_2017.svg/512px-Kompas_TV_2017.svg.png",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/kompas/index.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/S29tcGFzIFRW/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "MDTV",
-      "category": "Indonesia",
-      "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/mdtv/index.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TURUVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "Metro TV",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/MetroTV_logo.svg/512px-MetroTV_logo.svg.png",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/metrotv/index.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TWV0cm9UVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "MNCTV",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/MNCTV_logo.svg/512px-MNCTV_logo.svg.png",
-      "stream_url": "https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TU5DVFY/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "Moji",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Moji_logo.svg/512px-Moji_logo.svg.png",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/moji/index.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "RCTI",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RCTI_logo_2015.svg/512px-RCTI_logo_2015.svg.png",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/UkNUSS1DaGFubmVs/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "RTV",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/RTV_2024.svg/512px-RTV_2024.svg.png",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/rtv/index.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/cnR2IENobmw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "SCTV",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/SCTV_Logo.svg/512px-SCTV_Logo.svg.png",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/sctv/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/U0NUVi1teQ/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
-    },
-    {
-      "name": "SindoNews",
-      "category": "Indonesia",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
       "name": "Trans7",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Trans7_2013.svg/512px-Trans7_2013.svg.png",
+      "category": "1 Nasional",
+      "logo_url": "",
       "stream_url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
+        {
+          "stream_url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
         {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/trans7/index.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "user_agent": "",
           "referer": "",
           "headers": "",
           "drm_id": ""
         },
         {
           "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/VFJBTlM3LW15/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "user_agent": "",
           "referer": "",
           "headers": "",
           "drm_id": ""
@@ -382,24 +36,147 @@
     },
     {
       "name": "TransTV",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Trans_TV_2013.svg/512px-Trans_TV_2013.svg.png",
+      "category": "1 Nasional",
+      "logo_url": "",
       "stream_url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
         {
+          "stream_url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/transtv/index.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "user_agent": "",
           "referer": "",
           "headers": "",
           "drm_id": ""
         },
         {
           "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/VHJhbnNUVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "MNCTV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TU5DVFY/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "iNews",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "https://proxy-v.rctiplus.id/live/web/inews/index.m3u8",
+      "category": "Umum",
+      "logo_url": "",
+      "stream_url": "https://proxy-v.rctiplus.id/live/web/inews/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://proxy-v.rctiplus.id/live/web/inews/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "https://files.catbox.moe/scx9sh.mp4",
+      "category": "Umum",
+      "logo_url": "",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Kompas TV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/kompas/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/S29tcGFzIFRW/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
           "referer": "",
           "headers": "",
           "drm_id": ""
@@ -408,24 +185,440 @@
     },
     {
       "name": "TVOne",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/TvOne_2023.svg/512px-TvOne_2023.svg.png",
+      "category": "1 Nasional",
+      "logo_url": "",
       "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
         {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/tvone/index.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "user_agent": "",
           "referer": "",
           "headers": "",
           "drm_id": ""
         },
         {
           "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/VFZPTkU/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Metro TV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/metrotv/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TWV0cm9UVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "MAGNA TV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://edge.medcom.id/live-edge/smil:magna.smil/chunklist_w521170343_b1128000_sleng.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://edge.medcom.id/live-edge/smil:magna.smil/chunklist_w521170343_b1128000_sleng.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Garuda TV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://hgmtv.com:19360/garudatvlivestreaming/720p.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://hgmtv.com:19360/garudatvlivestreaming/720p.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Berita Satu",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/QmVyaXRhIFNhdHU/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "CNN Indonesia",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://video.detik.com/livecnn/smil:cnntv.smil/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://video.detik.com/livecnn/smil:cnntv.smil/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q05OaS1teQ/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "BTV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/btv/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/btv/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/QlRWIENoYW5uZWw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "CNBC Indonesia",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q05CQy1JbmRvbmVzaWE/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "GTV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/R1RWLUNIQU5ORUw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "SCTV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/sctv/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/sctv/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/U0NUVi1teQ/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Indosiar",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SW5kb3NpYXI/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "RCTI",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/UkNUSS1DaGFubmVs/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "MDTV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/mdtv/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TURUVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Mentari TV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Moji",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/moji/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "RTV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/rtv/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/cnR2IENobmw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "SindoNews",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8",
+          "user_agent": "",
           "referer": "",
           "headers": "",
           "drm_id": ""
@@ -434,24 +627,31 @@
     },
     {
       "name": "TVRI",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/TVRI_2019.svg/512px-TVRI_2019.svg.png",
+      "category": "1 Nasional",
+      "logo_url": "",
       "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
         {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/tvri/index.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "user_agent": "",
           "referer": "",
           "headers": "",
           "drm_id": ""
         },
         {
           "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/VFZSSQ/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "user_agent": "",
           "referer": "",
           "headers": "",
           "drm_id": ""
@@ -460,762 +660,1252 @@
     },
     {
       "name": "TVRI World",
-      "category": "Indonesia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/TVRI_2019.svg/512px-TVRI_2019.svg.png",
+      "category": "1 Nasional",
+      "logo_url": "",
       "stream_url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Bali TV",
-      "category": "Local",
+      "name": "ANTV",
+      "category": "1 Nasional",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/balitv/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/QU5UVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Bandung TV",
-      "category": "Local",
+      "name": "IDX Channel",
+      "category": "1 Nasional",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/bandungtv/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/idx/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "BN Channel",
-      "category": "Local",
-      "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h108/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Channel Jowo",
-      "category": "Local",
-      "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/stream.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "DAAI TV",
-      "category": "Local",
-      "logo_url": "",
-      "stream_url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Elshinta TV",
-      "category": "Local",
-      "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayasd-1.dens.tv/h/h216/stream.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Garuda TV",
-      "category": "Local",
-      "logo_url": "",
-      "stream_url": "https://hgmtv.com:19360/garudatvlivestreaming/720p.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Hanacaraka TV",
-      "category": "Local",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/hanacaraka/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Indonesiana TV",
-      "category": "Local",
-      "logo_url": "",
-      "stream_url": "https://tvstreamcast.com/indonesiana.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "JakTV",
-      "category": "Local",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/jaktv/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/idx/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
       "name": "JTV",
-      "category": "Local",
+      "category": "1 Nasional",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/jtv/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Magna Channel",
-      "category": "Local",
+      "name": "Channel Jowo",
+      "category": "1 Nasional",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h24/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/stream.m3u8?app_type=web&userid=lite&chname=Channel_Jowo",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/stream.m3u8?app_type=web&userid=lite&chname=Channel_Jowo",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
       "name": "Nusantara TV",
-      "category": "Local",
+      "category": "1 Nasional",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8?app_type=web&userid=lite&chname=Nusantara_TV_NTV-",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8?app_type=web&userid=lite&chname=Nusantara_TV_NTV-",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Dhoho TV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "HANACARAKA TV",
+      "category": "1 Nasional",
+      "logo_url": "",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/hanacaraka/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/hanacaraka/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://d1vckova5fh9mt.cloudfront.net/out/v1/17c724036c5f4615bd0b8093126b5c44/index.mpd",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "MOTOGP+2",
+      "category": "MOTOGP",
+      "logo_url": "",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/motogp.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/motogp.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Sky Sport MotoGP",
+      "category": "MOTOGP",
+      "logo_url": "",
+      "stream_url": "http://antman1.giize.com/live/valeri1./T9KJ65fzceats/136919.ts",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "http://antman1.giize.com/live/valeri1./T9KJ65fzceats/136919.ts",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Sky Sport MotoGP IT",
+      "category": "MOTOGP",
+      "logo_url": "",
+      "stream_url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/Q9HCQVD66DX86T/19133/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/Q9HCQVD66DX86T/19133/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "BRTV",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "CarubanTV",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "https://stream.carubantv.id/hls/0/stream.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://stream.carubantv.id/hls/0/stream.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "DavikaTV Lampung",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/davika/davika/chunklist_w997967539.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://5bf7b725107e5.streamlock.net/davika/davika/chunklist_w997967539.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Dhamma TV",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Duta TV",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "https://dutatv.siar.us/dutatv/live/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dutatv.siar.us/dutatv/live/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Jawapos TV Jakarta",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "JekTV",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "http://27.124.81.245:1935/jektv/myStream/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "http://27.124.81.245:1935/jektv/myStream/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "JITV Jogja",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "https://mam.jogjaprov.go.id:1937/tv/jitv_720p/chunklist_w1213012954.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://mam.jogjaprov.go.id:1937/tv/jitv_720p/chunklist_w1213012954.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Jogja TV",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Kawanua TV",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Kilisuci TV",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Madu TV",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "https://re1.siar.us/madutv/hd720/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://re1.siar.us/madutv/hd720/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "MQTV",
+      "category": "Daerah",
+      "logo_url": "",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
       "name": "Oxygen TV",
-      "category": "Local",
+      "category": "Daerah",
       "logo_url": "",
       "stream_url": "https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Celebrities TV",
-      "category": "Lifestyle",
+      "name": "PonTV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/celebrities/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Cooking TV",
-      "category": "Lifestyle",
+      "name": "Radar Tasikmalaya TV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q29va2luZyBUVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Crema TV",
-      "category": "Lifestyle",
+      "name": "RRI Net",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h202/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Dens Food Channel",
-      "category": "Lifestyle",
+      "name": "Riau TV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h248/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Dens Life & Style",
-      "category": "Lifestyle",
+      "name": "Salira TV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h222/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://live.salira.tv/p/3870/hybrid/play.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://live.salira.tv/p/3870/hybrid/play.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Dens Play",
-      "category": "Lifestyle",
+      "name": "Sriwijaya TV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h225/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Dens ShowBiz",
-      "category": "Lifestyle",
+      "name": "StaraTV Sumedang",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h203/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://stream.staratv.id/hls/0/stream.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://stream.staratv.id/hls/0/stream.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Eat N Go",
-      "category": "Lifestyle",
+      "name": "StaraTV Malang",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/208-ZWF0bmdvLXNjdGUzNQ/eat-go/live.mpd",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://malang.staratv.id/hls/0/stream.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://malang.staratv.id/hls/0/stream.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Fashion TV",
-      "category": "Lifestyle",
+      "name": "StaraTV Cianjur",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/RmFzaGlvbiBUVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://cianjur.staratv.id/hls/0/stream.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://cianjur.staratv.id/hls/0/stream.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Food Travel",
-      "category": "Lifestyle",
+      "name": "StaraTV Bandung",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/foodtravel/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://bandung.staratv.id/hls/0/stream.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://bandung.staratv.id/hls/0/stream.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Lifetime",
-      "category": "Lifestyle",
+      "name": "STV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/lifetime/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "WeDoTv Big Stories",
-      "category": "Lifestyle",
+      "name": "TATV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h69/wedotv_big_stories.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://v2.siar.us/tatv/live.sdp/playlist.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://v2.siar.us/tatv/live.sdp/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "BBC Earth",
-      "category": "Dokumenter",
+      "name": "TV9 Nusantara",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/bbcearth/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "CGTN Documentary",
-      "category": "Dokumenter",
+      "name": "TV MUI",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/cgtndoc/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://e.siar.us/live/tvmu.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://e.siar.us/live/tvmu.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Crime Investigation",
-      "category": "Dokumenter",
+      "name": "Timor TV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/crimeinvest/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "http://122.248.43.242:1935/TIMORTV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "http://122.248.43.242:1935/TIMORTV/_definst_/myStream/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Dens Knowledge",
-      "category": "Dokumenter",
+      "name": "Padang TV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h218/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Global Trekker",
-      "category": "Dokumenter",
+      "name": "Suara Surabaya FM",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/globetrekker/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "History",
-      "category": "Dokumenter",
+      "name": "DAAI TV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/history/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Love Nature",
-      "category": "Dokumenter",
+      "name": "Indonesiana TV",
+      "category": "Daerah",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/lovenature/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://tvstreamcast.com/indonesiana.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://tvstreamcast.com/indonesiana.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Outdoor Channel",
-      "category": "Dokumenter",
+      "name": "Magna Channel",
+      "category": "1 Nasional",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/outdoor/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h24/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h24/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Animax",
-      "category": "KIDS",
+      "name": "TNT Sports 1 UK",
+      "category": "TNT & EuroSport",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport1.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport1.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Cartoon Network",
-      "category": "KIDS",
+      "name": "TNT Sports 2 UK",
+      "category": "TNT & EuroSport",
       "logo_url": "",
-      "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q2FydG9vbiBOZXR3b3Jr/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport2.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport2.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Cartoon TV",
-      "category": "KIDS",
+      "name": "TNT Sports 3 UK",
+      "category": "TNT & EuroSport",
       "logo_url": "",
-      "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q2FydG9vbiBUVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport3.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport3.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Cartoon TV Classic",
-      "category": "KIDS",
+      "name": "TNT Sports 4 UK",
+      "category": "TNT & EuroSport",
       "logo_url": "",
-      "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q2FydG9vbiBUViBDbGFzc2ljcw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport4.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport4.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Cartoon TV Premium",
-      "category": "KIDS",
+      "name": "TNT Sports UK",
+      "category": "TNT & EuroSport",
       "logo_url": "",
-      "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q2FydG9vbiBUViBQcmVtaXVt/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "http://88b9da48.kazmazpaz.ru/iptv/Q3DW57VGFFQMKZ/2505/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "http://88b9da48.kazmazpaz.ru/iptv/Q3DW57VGFFQMKZ/2505/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Cartoonito",
-      "category": "KIDS",
+      "name": "MONOMAX SPORTS",
+      "category": "TNT & EuroSport",
       "logo_url": "",
-      "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q2FydG9vbml0bw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "CBeebies",
-      "category": "KIDS",
+      "name": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosportr.m3u8",
+      "category": "TNT & EuroSport",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/cbeebies/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosportr.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosportr.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "DreamWorks",
-      "category": "KIDS",
+      "name": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosportr2.m3u8",
+      "category": "TNT & EuroSport",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/dreamworks/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosportr2.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosportr2.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Dunia Anak",
-      "category": "KIDS",
+      "name": "SPOTV ID",
+      "category": "SPORTS",
       "logo_url": "",
-      "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/RHVuaWEgQW5haw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://d3b0v7fggu5zwm.cloudfront.net/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://d3b0v7fggu5zwm.cloudfront.net/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Golden Eagle Cartoon",
-      "category": "KIDS",
+      "name": "SPOTV 2 ID",
+      "category": "SPORTS",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayasd-1.dens.tv/s/s26/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://d2tjypxxy769fn.cloudfront.net/out/v1/46d9cf39b9a84183b8d5022ac8f4bc41/index.mpd",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Kids TV",
-      "category": "KIDS",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/kidstv/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Mentari TV",
-      "category": "KIDS",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Mentari_TV_logo.svg/512px-Mentari_TV_logo.svg.png",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/mentari/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Moonbug",
-      "category": "KIDS",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/moonbug/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Nick Jr.",
-      "category": "KIDS",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/nickjr/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Nickelodeon",
-      "category": "KIDS",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/nikleodeon/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Zoo Moo",
-      "category": "KIDS",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/zoomoo/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "beIN Sports 1",
-      "category": "SPORT",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/BeIN_Sports_logo.svg/512px-BeIN_Sports_logo.svg.png",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/bein1/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "beIN Sports 2",
-      "category": "SPORT",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/BeIN_Sports_logo.svg/512px-BeIN_Sports_logo.svg.png",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/bein2/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "beIN Sports 3",
-      "category": "SPORT",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/BeIN_Sports_logo.svg/512px-BeIN_Sports_logo.svg.png",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/bein3/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Fight Sports",
-      "category": "SPORT",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/fightsports/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Soccer Channel",
-      "category": "SPORT",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/soccer/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Sportstars",
-      "category": "SPORT",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Sportstars 2",
-      "category": "SPORT",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://d2tjypxxy769fn.cloudfront.net/out/v1/46d9cf39b9a84183b8d5022ac8f4bc41/index.mpd",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
       "name": "SPOTV",
-      "category": "SPORT",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/SPOTV_logo.svg/512px-SPOTV_logo.svg.png",
+      "category": "SPORTS",
+      "logo_url": "",
       "stream_url": "https://dsgtq5sngxkde.cloudfront.net/spotv/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/spotv/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
       "name": "SPOTV 2",
-      "category": "SPORT",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/SPOTV_logo.svg/512px-SPOTV_logo.svg.png",
+      "category": "SPORTS",
+      "logo_url": "",
       "stream_url": "https://dsgtq5sngxkde.cloudfront.net/spotv2/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/spotv2/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Motorvision",
-      "category": "SPORT",
+      "name": "BBC Earth",
+      "category": "Knowledge",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h09/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/bbcearth/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/bbcearth/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "WeDoTv Sports",
-      "category": "SPORT",
+      "name": "CGTN Documentary",
+      "category": "Knowledge",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h71/wedo_sport.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/cgtndoc/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/cgtndoc/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Al Quran Al Kareem",
-      "category": "Religi",
+      "name": "Crime Investigation",
+      "category": "Knowledge",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/alquran/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/crimeinvest/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/crimeinvest/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "DMI TV",
-      "category": "Religi",
+      "name": "Dens Knowledge",
+      "category": "Knowledge",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/dmi/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h218/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h218/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Muslim TV",
-      "category": "Religi",
+      "name": "Global Trekker",
+      "category": "Knowledge",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/muslimtv/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/globetrekker/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/globetrekker/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Rodja TV",
-      "category": "Religi",
+      "name": "History",
+      "category": "Knowledge",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h233/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/history/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/history/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "Sunna TV",
-      "category": "Religi",
+      "name": "Love Nature",
+      "category": "Knowledge",
       "logo_url": "",
-      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h38/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/lovenature/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/lovenature/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     },
     {
-      "name": "TV MU",
-      "category": "Religi",
+      "name": "Outdoor Channel",
+      "category": "Knowledge",
       "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/tvmu/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/outdoor/index.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "TV9 NU",
-      "category": "Religi",
-      "logo_url": "",
-      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/tv9/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/outdoor/index.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
     }
   ]
 }
