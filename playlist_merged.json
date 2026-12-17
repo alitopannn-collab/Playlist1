@@ -81,18 +81,14 @@
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "iNews",
-      "category": "1 Nasional",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RCTI_logo_2015.svg/512px-RCTI_logo_2015.svg.png",
-      "stream_url": "https://proxy-v.rctiplus.id/live/web/inews/index.m3u8",
+      "backup_streams": [
+        {"stream_url": "https://proxy-v.rctiplus.id/live/web/inews/index.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
       "referer": "",
       "headers": "",
-      "drm_id": "",
-      "backup_streams": []
+      "drm_id": ""
+        }
+      ]
     },
     {
       "name": "Kompas TV",
