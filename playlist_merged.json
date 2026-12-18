@@ -205,14 +205,7 @@
       "headers": "",
       "drm_id": "",
       "backup_streams": [
-        {
-          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
+              ]
     },
     {
       "name": "Berita Satu",
@@ -394,7 +387,7 @@
     },
     {
       "name": "Mentari TV",
-      "category": "[ID] Indonesia Channel 1",
+      "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
       "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
       "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
@@ -1515,7 +1508,7 @@
     },
     {
       "name": "SPOTV",
-      "category": "Sports",
+      "category": "SPORTS",
       "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_spotv.png",
       "stream_url": "https://dsgtq5sngxkde.cloudfront.net/spotv/index.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
@@ -1526,7 +1519,7 @@
     },
     {
       "name": "SPOTV 2",
-      "category": "Sports",
+      "category": "SPORTS",
       "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_spotv2.png",
       "stream_url": "https://dsgtq5sngxkde.cloudfront.net/spotv2/index.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
