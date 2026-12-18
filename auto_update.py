@@ -7,21 +7,30 @@ import ssl
 
 PLAYLIST_FILE = "playlist_merged.json"
 
-# Daftar sumber M3U referensi (hanya dipakai untuk mencari pembaruan URL)
 SOURCES = [
     "https://raw.githubusercontent.com/apistech/project/refs/heads/main/IndihomeTV.m3u",
     "https://raw.githubusercontent.com/dhasap/dhanytv/main/dhanytv.m3u",
     "https://raw.githubusercontent.com/bang-joe/update/main/Playlist",
 ]
 
-# Abaikan error sertifikat SSL saat mengecek link stream
+# Daftar URL/domain sampah atau video dummy yang WAJIB diabaikan
+BLACKLIST_KEYWORDS = [
+    "files.catbox.moe",
+    "scx9sh.mp4",
+    ".mp4", # Hindari video statis mp4 menggantikan live TV (m3u8/mpd)
+]
+
 SSL_CTX = ssl.create_default_context()
 SSL_CTX.check_hostname = False
 SSL_CTX.verify_mode = ssl.CERT_NONE
 
 
+def is_blacklisted(url: str) -> bool:
+    ul = url.lower()
+    return any(bad in ul for bad in BLACKLIST_KEYWORDS)
+
+
 def normalize_name(name: str) -> str:
-    """Normalisasi nama channel agar pencocokan lebih akurat (abaikan spasi, simbol, huruf besar/kecil)."""
     return re.sub(r"[^a-z0-9]", "", name.lower())
 
 
@@ -35,8 +44,7 @@ def fetch_text(url: str, timeout: int = 15) -> str:
 
 
 def is_url_alive(url: str, ua: str = "", referer: str = "", timeout: int = 6) -> bool:
-    """Cek apakah URL stream masih aktif/merespons."""
-    if not url or not url.startswith(("http://", "https://")):
+    if not url or not url.startswith(("http://", "https://")) or is_blacklisted(url):
         return False
 
     headers = {
@@ -45,7 +53,6 @@ def is_url_alive(url: str, ua: str = "", referer: str = "", timeout: int = 6) ->
     if referer:
         headers["Referer"] = referer
 
-    # Coba HEAD terlebih dahulu, jika ditolak (405/403) coba GET dengan Range kecil
     for method in ("HEAD", "GET"):
         try:
             req_headers = dict(headers)
@@ -69,7 +76,6 @@ def is_url_alive(url: str, ua: str = "", referer: str = "", timeout: int = 6) ->
 
 
 def parse_m3u_content(content: str) -> dict:
-    """Parse M3U menjadi dictionary: normalized_name -> list of candidate entries."""
     candidates = {}
     lines = [line.strip() for line in content.splitlines()]
 
@@ -163,6 +169,10 @@ def parse_m3u_content(content: str) -> dict:
             if not raw_url.startswith(("http://", "https://")) or not cur_name:
                 continue
 
+            # Abaikan link dummy/blacklist
+            if is_blacklisted(raw_url):
+                continue
+
             key = normalize_name(cur_name)
             candidates.setdefault(key, []).append({
                 "name": cur_name,
@@ -175,7 +185,6 @@ def parse_m3u_content(content: str) -> dict:
                 "drm_key": cur_drm_key,
             })
 
-            # Reset DRM agar tidak bocor ke URL berikutnya
             cur_drm_type = ""
             cur_drm_key = ""
 
@@ -210,7 +219,6 @@ def main():
     drm_lookup = {(d.get("drm_type", ""), d.get("drm_key", "")): d.get("drm_id", "") for d in drm_list}
     channels = data.get("channels", [])
 
-    # 1. Unduh semua sumber M3U referensi sebagai gudang pencarian
     source_pool = {}
     for src_url in SOURCES:
         print(f"[SUMBER] Mengunduh {src_url}...")
@@ -223,9 +231,7 @@ def main():
             print(f"[WARN] Gagal mengunduh {src_url}: {e}")
 
     updated_count = 0
-    backup_added_count = 0
 
-    # 2. Periksa setiap channel yang ADA di playlist_merged.json (whitelist dinamis)
     for ch in channels:
         name = ch.get("name", "")
         norm = normalize_name(name)
@@ -233,18 +239,17 @@ def main():
         current_ua = ch.get("user_agent", "")
         current_ref = ch.get("referer", "")
 
-        alive = is_url_alive(current_url, current_ua, current_ref)
-        if alive:
+        # Jika stream_url saat ini adalah link blacklist (seperti catbox.moe), paksa ganti!
+        if not is_blacklisted(current_url) and is_url_alive(current_url, current_ua, current_ref):
             continue
 
-        print(f"[MATI] {name} -> {current_url}")
+        print(f"[CEK] {name} -> {current_url}")
 
-        # Cari kandidat pengganti dari source_pool dengan nama yang cocok
         candidates = source_pool.get(norm, [])
         found_replacement = None
 
         for cand in candidates:
-            if cand["stream_url"] == current_url:
+            if cand["stream_url"] == current_url or is_blacklisted(cand["stream_url"]):
                 continue
             if is_url_alive(cand["stream_url"], cand["user_agent"], cand["referer"]):
                 found_replacement = cand
@@ -270,13 +275,24 @@ def main():
             updated_count += 1
             print(f"  [UPDATE] Diganti dengan -> {found_replacement['stream_url']}")
         else:
-            print(f"  [GAGAL] Tidak menemukan pengganti yang hidup untuk {name}")
+            # Jika tidak ada pengganti baru, coba promosi dari backup_streams jika ada yang bukan blacklist
+            backups = ch.get("backup_streams", [])
+            valid_backup = next((b for b in backups if not is_blacklisted(b.get("stream_url", ""))), None)
+            if is_blacklisted(current_url) and valid_backup:
+                ch["stream_url"] = valid_backup["stream_url"]
+                ch["user_agent"] = valid_backup.get("user_agent", current_ua)
+                ch["referer"] = valid_backup.get("referer", "")
+                ch["headers"] = valid_backup.get("headers", "")
+                ch["drm_id"] = valid_backup.get("drm_id", "")
+                updated_count += 1
+                print(f"  [FALLBACK] Dipindah dari backup -> {ch['stream_url']}")
+            else:
+                print(f"  [GAGAL] Tidak menemukan pengganti yang hidup untuk {name}")
 
-    # 3. Simpan hasil jika ada perubahan
     data["drm"] = drm_list
     data["channels"] = channels
 
-    if updated_count > 0 or backup_added_count > 0:
+    if updated_count > 0:
         with open(PLAYLIST_FILE, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
         print(f"[SELESAI] {updated_count} channel berhasil diperbarui.")
