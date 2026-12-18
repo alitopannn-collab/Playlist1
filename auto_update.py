@@ -17,7 +17,17 @@ SOURCES = [
 BLACKLIST_KEYWORDS = [
     "files.catbox.moe",
     "scx9sh.mp4",
-    ".mp4", # Hindari video statis mp4 menggantikan live TV (m3u8/mpd)
+    ".mp4",  # Hindari video statis mp4 menggantikan live TV (m3u8/mpd)
+]
+
+# Domain yang sering geo-block di server GitHub (jangan dianggap mati / jangan ditimpa)
+PROTECTED_DOMAINS = [
+    "live.cnbcindonesia.com",
+    "video.detik.com",
+    "cloudfront.net",
+    "rctiplus.id",
+    "dens.tv",
+    "transvision.co.id",
 ]
 
 SSL_CTX = ssl.create_default_context()
@@ -30,6 +40,11 @@ def is_blacklisted(url: str) -> bool:
     return any(bad in ul for bad in BLACKLIST_KEYWORDS)
 
 
+def is_protected(url: str) -> bool:
+    ul = url.lower()
+    return any(dom in ul for dom in PROTECTED_DOMAINS)
+
+
 def normalize_name(name: str) -> str:
     return re.sub(r"[^a-z0-9]", "", name.lower())
 
@@ -37,7 +52,9 @@ def normalize_name(name: str) -> str:
 def fetch_text(url: str, timeout: int = 15) -> str:
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0 Safari/537.36"},
+        headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0 Safari/537.36"
+        },
     )
     with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
         return resp.read().decode("utf-8-sig", errors="ignore")
@@ -113,7 +130,9 @@ def parse_m3u_content(content: str) -> dict:
             if comma_idx != -1:
                 cur_name = line[comma_idx + 1:].strip()
             else:
-                name_match = re.search(r'tvg-name\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', line, re.IGNORECASE)
+                name_match = re.search(
+                    r'tvg-name\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', line, re.IGNORECASE
+                )
                 cur_name = (
                     (name_match.group(1) or name_match.group(2) or "").strip()
                     if name_match
@@ -216,7 +235,10 @@ def main():
         data = json.load(f)
 
     drm_list = data.get("drm", [])
-    drm_lookup = {(d.get("drm_type", ""), d.get("drm_key", "")): d.get("drm_id", "") for d in drm_list}
+    drm_lookup = {
+        (d.get("drm_type", ""), d.get("drm_key", "")): d.get("drm_id", "")
+        for d in drm_list
+    }
     channels = data.get("channels", [])
 
     source_pool = {}
@@ -239,7 +261,11 @@ def main():
         current_ua = ch.get("user_agent", "")
         current_ref = ch.get("referer", "")
 
-        # Jika stream_url saat ini adalah link blacklist (seperti catbox.moe), paksa ganti!
+        # Jangan sentuh URL dari domain yang dilindungi (kecuali link tersebut blacklist)
+        if not is_blacklisted(current_url) and is_protected(current_url):
+            continue
+
+        # Jika stream_url saat ini bukan blacklist dan masih aktif, lewati
         if not is_blacklisted(current_url) and is_url_alive(current_url, current_ua, current_ref):
             continue
 
@@ -277,7 +303,10 @@ def main():
         else:
             # Jika tidak ada pengganti baru, coba promosi dari backup_streams jika ada yang bukan blacklist
             backups = ch.get("backup_streams", [])
-            valid_backup = next((b for b in backups if not is_blacklisted(b.get("stream_url", ""))), None)
+            valid_backup = next(
+                (b for b in backups if not is_blacklisted(b.get("stream_url", ""))),
+                None,
+            )
             if is_blacklisted(current_url) and valid_backup:
                 ch["stream_url"] = valid_backup["stream_url"]
                 ch["user_agent"] = valid_backup.get("user_agent", current_ua)
