@@ -155,6 +155,13 @@
           "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
           "drm_id": "drm_1"
         }
+        {
+        "stream_url": "https://proxy-v.rctiplus.id/live/web/mnctv/index.m3u8",
+        "user_agent": "android-R+",
+        "referer": "https://www.rctiplus.com/",
+        "headers": "",
+        "drm_id": "",
+        }
       ]
     },
     {
