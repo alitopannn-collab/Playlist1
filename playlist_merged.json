@@ -143,9 +143,9 @@
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg",
       "stream_url": "https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
       "referer": "https://www.rctiplus.com/",
-      "headers": "",
+      "headers": "{\"Origin\": \"https://www.rctiplus.com\"}",
       "drm_id": "",
       "backup_streams": [
         {
