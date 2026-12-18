@@ -90,7 +90,7 @@ def is_url_alive(url: str, ua: str = "", referer: str = "", timeout: int = 6) ->
         except urllib.error.HTTPError as e:
             if e.code in (200, 206, 301, 302, 416):
                 return True
-            if method == "HEAD" and e.code in (400, 403, 405):
+            if method == "HEAD" and e.code in (400, 403, 404, 405, 501):
                 continue
             return False
         except Exception:
@@ -239,9 +239,18 @@ def load_existing_playlist(path: str) -> tuple[list, dict]:
     try:
         with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
+        if not isinstance(data, dict):
+            return [], {}
         drm_list = data.get("drm", [])
+        if not isinstance(drm_list, list):
+            drm_list = []
+        channels = data.get("channels", [])
+        if not isinstance(channels, list):
+            channels = []
         existing_map = {
-            normalize_name(ch.get("name", "")): ch for ch in data.get("channels", [])
+            normalize_name(ch.get("name", "")): ch
+            for ch in channels
+            if isinstance(ch, dict)
         }
         return drm_list, existing_map
     except Exception:
@@ -253,8 +262,14 @@ def main():
         print(f"[ERROR] File {WHITELIST_FILE} tidak ditemukan.")
         return
 
-    with open(WHITELIST_FILE, "r", encoding="utf-8") as f:
-        whitelist = json.load(f)
+    try:
+        with open(WHITELIST_FILE, "r", encoding="utf-8") as f:
+            whitelist = json.load(f)
+        if not isinstance(whitelist, list):
+            raise ValueError("root JSON harus berupa array")
+    except (json.JSONDecodeError, OSError, ValueError) as e:
+        print(f"[ERROR] Gagal membaca {WHITELIST_FILE}: {e}")
+        return
 
     # Muat data lama sebagai pengaman (Opsi C)
     drm_list, existing_map = load_existing_playlist(OUTPUT_FILE)
@@ -278,9 +293,15 @@ def main():
     output_channels = []
 
     for item in whitelist:
-        name = item.get("name", "").strip()
-        category = item.get("category", "Lainnya").strip()
-        logo = item.get("logo_url", "").strip()
+        if not isinstance(item, dict):
+            print("[WARN] Item whitelist tidak valid, dilewati.")
+            continue
+        name = str(item.get("name") or "").strip()
+        if not name:
+            print("[WARN] Channel tanpa nama dilewati.")
+            continue
+        category = str(item.get("category") or "Lainnya").strip()
+        logo = str(item.get("logo_url") or "").strip()
         locked = item.get("locked", False)
         norm = normalize_name(name)
 
@@ -366,7 +387,25 @@ def main():
         else:
             # Jangan hapus channel walaupun belum ketemu pengganti
             if old_ch:
+                old_ch["name"] = name
+                old_ch["category"] = category
+                if logo:
+                    old_ch["logo_url"] = logo
                 output_channels.append(old_ch)
+            elif item.get("stream_url"):
+                # Fallback terakhir untuk channel baru: gunakan stream yang tercatat
+                # di whitelist agar tidak hilang hanya karena pemeriksaan sumber gagal.
+                output_channels.append({
+                    "name": name,
+                    "category": category,
+                    "logo_url": logo,
+                    "stream_url": item["stream_url"],
+                    "user_agent": item.get("user_agent", ""),
+                    "referer": item.get("referer", ""),
+                    "headers": item.get("headers", ""),
+                    "drm_id": item.get("drm_id", ""),
+                    "backup_streams": item.get("backup_streams", []),
+                })
             print(f"[GAGAL] Tidak ketemu pengganti aktif untuk: {name} (dipertahankan)")
 
     result = {

@@ -146,6 +146,17 @@
       "backup_streams": []
     },
     {
+      "name": "Garuda TV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
+      "stream_url": "https://hgmtv.com:19360/garudatvlivestreaming/720p.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
       "name": "Berita Satu",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_BERITA_SATU_(Color)_2025_10_24_11_52_17.jpg",
@@ -474,20 +485,12 @@
       "name": "TVRI World",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_180x180-CL-TVRI-World_2025_11_03_11_11_10.jpg",
-      "stream_url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tvriwo.m3u8",
       "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tvriwo.m3u8",
-          "user_agent": "",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
+      "backup_streams": []
     },
     {
       "name": "ANTV",
@@ -626,6 +629,28 @@
       "backup_streams": []
     },
     {
+      "name": "Sky Sport MotoGP",
+      "category": "MOTOGP",
+      "logo_url": "http://103.240.148.55:8080/files/Picon/SKYSPORTMOTOGP.png",
+      "stream_url": "http://antman1.giize.com/live/valeri1./T9KJ65fzceats/136919.ts",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "Sky Sport MotoGP HD IT",
+      "category": "MOTOGP",
+      "logo_url": "http://epg.one/img2/6561.png",
+      "stream_url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/Q9HCQVD66DX86T/19133/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
       "name": "BRTV",
       "category": "Daerah",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/brtv5.png",
@@ -654,6 +679,28 @@
           "drm_id": ""
         }
       ]
+    },
+    {
+      "name": "DavikaTV Lampung",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/davika.png",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/davika/davika/chunklist_w997967539.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "Dhamma TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dhamma.png",
+      "stream_url": "https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
     },
     {
       "name": "Duta TV",
@@ -702,6 +749,17 @@
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jitv.png",
       "stream_url": "https://mam.jogjaprov.go.id:1937/tv/jitv_720p/chunklist_w1213012954.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "Jogja TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jogjatv.png",
+      "stream_url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
       "referer": "",
       "headers": "",
       "drm_id": "",
@@ -816,6 +874,17 @@
       ]
     },
     {
+      "name": "RRI Net",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/rrinet5.png",
+      "stream_url": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
       "name": "Riau TV",
       "category": "Daerah",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/riautv.png",
@@ -844,6 +913,17 @@
           "drm_id": ""
         }
       ]
+    },
+    {
+      "name": "Sriwijaya TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/sriwijaya.png",
+      "stream_url": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
     },
     {
       "name": "StaraTV Sumedang",
@@ -898,6 +978,17 @@
       ]
     },
     {
+      "name": "STV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stv.png",
+      "stream_url": "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
       "name": "TATV",
       "category": "Daerah",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tatv.png",
@@ -928,10 +1019,32 @@
       "backup_streams": []
     },
     {
+      "name": "TV MUI",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mui.png",
+      "stream_url": "https://e.siar.us/live/tvmu.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
       "name": "Timor TV",
       "category": "Daerah",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/timor5.png",
       "stream_url": "http://122.248.43.242:1935/TIMORTV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "Padang TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/padangtv.png",
+      "stream_url": "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
       "referer": "",
       "headers": "",
@@ -1065,6 +1178,17 @@
           "drm_id": ""
         }
       ]
+    },
+    {
+      "name": "TNT Sports FHD UK",
+      "category": "TNT & EuroSport",
+      "logo_url": "http://epg.one/img/2889.png",
+      "stream_url": "http://88b9da48.kazmazpaz.ru/iptv/Q3DW57VGFFQMKZ/2505/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
     },
     {
       "name": "MONOMAX SPORTS",
