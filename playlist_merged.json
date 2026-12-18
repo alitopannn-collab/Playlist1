@@ -1,333 +1,1648 @@
-import json
-import os
-import re
-import urllib.request
-import urllib.error
-import ssl
-
-PLAYLIST_FILE = "playlist_merged.json"
-
-SOURCES = [
-    "https://raw.githubusercontent.com/apistech/project/refs/heads/main/IndihomeTV.m3u",
-    "https://raw.githubusercontent.com/dhasap/dhanytv/main/dhanytv.m3u",
-    "https://raw.githubusercontent.com/bang-joe/update/main/Playlist",
-]
-
-# Daftar URL/domain sampah atau video dummy yang WAJIB diabaikan
-BLACKLIST_KEYWORDS = [
-    "files.catbox.moe",
-    "scx9sh.mp4",
-    ".mp4",  # Hindari video statis mp4 menggantikan live TV (m3u8/mpd)
-]
-
-# Domain yang sering geo-block di server GitHub (jangan dianggap mati / jangan ditimpa)
-PROTECTED_DOMAINS = [
-    "live.cnbcindonesia.com",
-    "video.detik.com",
-    "cloudfront.net",
-    "rctiplus.id",
-    "dens.tv",
-    "transvision.co.id",
-]
-
-SSL_CTX = ssl.create_default_context()
-SSL_CTX.check_hostname = False
-SSL_CTX.verify_mode = ssl.CERT_NONE
-
-
-def is_blacklisted(url: str) -> bool:
-    ul = url.lower()
-    return any(bad in ul for bad in BLACKLIST_KEYWORDS)
-
-
-def is_protected(url: str) -> bool:
-    ul = url.lower()
-    return any(dom in ul for dom in PROTECTED_DOMAINS)
-
-
-def normalize_name(name: str) -> str:
-    return re.sub(r"[^a-z0-9]", "", name.lower())
-
-
-def fetch_text(url: str, timeout: int = 15) -> str:
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0 Safari/537.36"
+{
+  "drm": [
+    {
+      "drm_id": "drm_1",
+      "drm_type": "org.w3.clearkey",
+      "drm_key": "6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9"
+    },
+    {
+      "drm_id": "drm_2",
+      "drm_type": "com.widevine.alpha",
+      "drm_key": "https://boti.my.id/saya.suka?id=89&type=fitnah"
+    },
+    {
+      "drm_id": "drm_3",
+      "drm_type": "com.widevine.alpha",
+      "drm_key": "https://boti.my.id/saya.suka?id=119&type=fitnah"
+    },
+    {
+      "drm_id": "drm_4",
+      "drm_type": "com.widevine.alpha",
+      "drm_key": "https://boti.my.id/saya.suka?id=120&type=fitnah"
+    }
+  ],
+  "channels": [
+    {
+      "name": "Trans7",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_trans7.png",
+      "stream_url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/trans7/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
         },
-    )
-    with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
-        return resp.read().decode("utf-8-sig", errors="ignore")
-
-
-def is_url_alive(url: str, ua: str = "", referer: str = "", timeout: int = 6) -> bool:
-    if not url or not url.startswith(("http://", "https://")) or is_blacklisted(url):
-        return False
-
-    headers = {
-        "User-Agent": ua or "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0 Safari/537.36"
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/VFJBTlM3LW15/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "TransTV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_transtv.png",
+      "stream_url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/transtv/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/VHJhbnNUVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "MNCTV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg",
+      "stream_url": "hhttps://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.cubmu.com/",
+      "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+      "drm_id": "drm_1",
+      "backup_streams": [
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TU5DVFY/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "iNews",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/inews.png",
+      "stream_url": "https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://proxy-v.rctiplus.id/live/web/inews/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Kompas TV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_kompastv.png",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/kompas/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/S29tcGFzIFRW/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "TVOne",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvone.png",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/tvone/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/VFZPTkU/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "Metro TV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_metrotv.png",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/metrotv/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TWV0cm9UVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "MAGNA TV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/magna.png",
+      "stream_url": "https://edge.medcom.id/live-edge/smil:magna.smil/chunklist_w521170343_b1128000_sleng.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Garuda TV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Berita Satu",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_BERITA_SATU_(Color)_2025_10_24_11_52_17.jpg",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/QmVyaXRhIFNhdHU/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "CNN Indonesia",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cnnindonesia.png",
+      "stream_url": "http://013tv.com:8080/F33848/cbd9779b/165062",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+      "referer": "http://live.cnbcindonesia.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q05OaS1teQ/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "BTV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_btv.png",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/QlRWIENoYW5uZWw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "CNBC Indonesia",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cnbcindonesia.png",
+      "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q05CQy1JbmRvbmVzaWE/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.cubmu.com/",
+      "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+      "drm_id": "drm_1",
+      "backup_streams": [
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q05CQy1JbmRvbmVzaWE/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "GTV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_GTV-180x180_2025_11_06_13_07_56.jpg",
+      "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/R1RWLUNIQU5ORUw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.cubmu.com/",
+      "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+      "drm_id": "drm_1",
+      "backup_streams": [
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/R1RWLUNIQU5ORUw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "SCTV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/sctv/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/U0NUVi1teQ/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "Indosiar",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png",
+      "stream_url": "https://vidsemar.pages.dev/terraluna3/205.mpd",
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
+      "referer": "https://www.vidio.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SW5kb3NpYXI/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "RCTI",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_RCTI-180x180_2025_11_06_13_09_06.jpg",
+      "stream_url": "https://rplus.inisemar.my.id/rcti.m3u8",
+      "user_agent": "android-R+",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/UkNUSS1DaGFubmVs/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "MDTV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MDTV-180x180-CL_2025_10_08_13_01_28.jpg",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/mdtv/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TURUVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "Mentari TV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
+      "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
+      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
+      "referer": "",
+      "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
+          "referer": "",
+          "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Moji",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_moji.png",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/moji/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "RTV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_rtv.png",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/rtv/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/cnR2IENobmw/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "SindoNews",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sindonews.png",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "TVRI",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvri.png",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/tvri/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/VFZSSQ/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "TVRI World",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_180x180-CL-TVRI-World_2025_11_03_11_11_10.jpg",
+      "stream_url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "ANTV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_antv.png",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/QU5UVg/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.cubmu.com/",
+          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
+          "drm_id": "drm_1"
+        }
+      ]
+    },
+    {
+      "name": "IDX Channel",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_IDX-180x180_2025_11_06_13_10_27.jpg",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.visionplus.id/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "JTV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jtv.png",
+      "stream_url": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Channel Jowo",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jowo.png",
+      "stream_url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/stream.m3u8?app_type=web&userid=lite&chname=Channel_Jowo",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "referer": "http://www.dens.tv/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.dens.tv/",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Nusantara TV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/ntv5.png",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8?app_type=web&userid=lite&chname=Nusantara_TV_NTV-",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "referer": "http://www.dens.tv/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.dens.tv/",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Dhoho TV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dhoho5.png",
+      "stream_url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
+      "user_agent": "DRM Player/2.5.6 (Linux; Android 14; 24040RN64Y) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36 ExoPlayerLib/1.10.0-alpha01",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "DRM Player/2.5.6 (Linux; Android 14; 24040RN64Y) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36 ExoPlayerLib/1.10.0-alpha01",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "HANACARAKA TV",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/hanacaraka.png",
+      "stream_url": "https://d1vckova5fh9mt.cloudfront.net/out/v1/17c724036c5f4615bd0b8093126b5c44/index.mpd",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+      "referer": "https://www.visionplus.id/",
+      "headers": "",
+      "drm_id": "drm_2",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        },
+        {
+          "stream_url": "https://d1vckova5fh9mt.cloudfront.net/out/v1/17c724036c5f4615bd0b8093126b5c44/index.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+          "referer": "https://www.visionplus.id/",
+          "headers": "",
+          "drm_id": "drm_2"
+        }
+      ]
+    },
+    {
+      "name": "MOTOGP+2",
+      "category": "MOTOGP",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/motogp.png",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/motogp.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Sky Sport MotoGP",
+      "category": "MOTOGP",
+      "logo_url": "http://103.240.148.55:8080/files/Picon/SKYSPORTMOTOGP.png",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Sky Sport MotoGP HD IT",
+      "category": "MOTOGP",
+      "logo_url": "http://epg.one/img2/6561.png",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "BRTV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/brtv5.png",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "CarubanTV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/caruban.png",
+      "stream_url": "https://stream.carubantv.id/hls/0/stream.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "DavikaTV Lampung",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/davika.png",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Dhamma TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dhamma.png",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Duta TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dutatv.png",
+      "stream_url": "https://dutatv.siar.us/dutatv/live/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Jawapos TV Jakarta",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jawapos2.png",
+      "stream_url": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "JekTV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jektv.png",
+      "stream_url": "http://27.124.81.245:1935/jektv/myStream/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "JITV Jogja",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jitv.png",
+      "stream_url": "https://mam.jogjaprov.go.id:1937/tv/jitv_720p/chunklist_w1213012954.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Jogja TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jogjatv.png",
+      "stream_url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Kawanua TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/kawanua.png",
+      "stream_url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Kilisuci TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/kstv.png",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Madu TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/madutv.png",
+      "stream_url": "https://re1.siar.us/madutv/hd720/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "MQTV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mqtv.png",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Oxygen TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/oxygen.png",
+      "stream_url": "https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "PonTV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/pontv.png",
+      "stream_url": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Radar Tasikmalaya TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/radar.png",
+      "stream_url": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "RRI Net",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/rrinet5.png",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Riau TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/riautv.png",
+      "stream_url": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Salira TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/salira.png",
+      "stream_url": "https://live.salira.tv/p/3870/hybrid/play.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Sriwijaya TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/sriwijaya.png",
+      "stream_url": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "StaraTV Sumedang",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stara5.png",
+      "stream_url": "https://stream.staratv.id/hls/0/stream.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "StaraTV Malang",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stara5.png",
+      "stream_url": "https://malang.staratv.id/hls/0/stream.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "StaraTV Cianjur",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stara5.png",
+      "stream_url": "https://cianjur.staratv.id/hls/0/stream.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "StaraTV Bandung",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stara5.png",
+      "stream_url": "https://bandung.staratv.id/hls/0/stream.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "STV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stv.png",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "TATV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tatv.png",
+      "stream_url": "https://v2.siar.us/tatv/live.sdp/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "TV9 Nusantara",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tv9.png",
+      "stream_url": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "TV MUI",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mui.png",
+      "stream_url": "https://e.siar.us/live/tvmu.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Timor TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/timor5.png",
+      "stream_url": "http://122.248.43.242:1935/TIMORTV/_definst_/myStream/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Padang TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/padangtv.png",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Suara Surabaya FM",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/ssfm.png",
+      "stream_url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "DAAI TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_daaitv.png",
+      "stream_url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Indonesiana TV",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indonesianatv.png",
+      "stream_url": "https://tvstreamcast.com/indonesiana.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "Magna Channel",
+      "category": "Nasional",
+      "logo_url": "https://pic.dens.tv/tv_183x174/Magna_Channel_1.jpg",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h24/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "TNT Sports 1 HD UK",
+      "category": "TNT & EuroSport",
+      "logo_url": "http://epg.one/img/2889.png",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport1.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "TNT Sports 2 HD UK",
+      "category": "TNT & EuroSport",
+      "logo_url": "http://epg.one/img/2890.png",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport2.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "TNT Sports 3 HD UK",
+      "category": "TNT & EuroSport",
+      "logo_url": "http://epg.one/img/3560.png",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport3.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "TNT Sports 4 HD UK",
+      "category": "TNT & EuroSport",
+      "logo_url": "http://epg.one/img/3560.png",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport4.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "TNT Sports FHD UK",
+      "category": "TNT & EuroSport",
+      "logo_url": "http://epg.one/img/2889.png",
+      "stream_url": "http://88b9da48.kazmazpaz.ru/iptv/Q3DW57VGFFQMKZ/2505/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "MONOMAX SPORTS",
+      "category": "TNT & EuroSport",
+      "logo_url": "https://i.imgur.com/mRhtasR.png",
+      "stream_url": "https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd",
+      "user_agent": "ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "EuroSport 1 NL",
+      "category": "TNT & EuroSport",
+      "logo_url": "http://epg.one/img/5883.png",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosportr.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "EuroSport 2 NL",
+      "category": "TNT & EuroSport",
+      "logo_url": "http://epg.one/img/5883.png",
+      "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosportr2.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": [
+        {
+          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referer": "",
+          "headers": "",
+          "drm_id": ""
+        }
+      ]
+    },
+    {
+      "name": "SPOTV ID",
+      "category": "SPORTS",
+      "logo_url": "https://raw.githubusercontent.com/aderandi/iptv-playlist/refs/heads/main/Logo/Spotv.png",
+      "stream_url": "https://d3b0v7fggu5zwm.cloudfront.net/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36",
+      "referer": "https://www.visionplus.id/webclient/live",
+      "headers": "",
+      "drm_id": "drm_3",
+      "backup_streams": []
+    },
+    {
+      "name": "SPOTV 2 ID",
+      "category": "SPORTS",
+      "logo_url": "https://raw.githubusercontent.com/aderandi/iptv-playlist/refs/heads/main/Logo/Spotv%202.png",
+      "stream_url": "https://d2tjypxxy769fn.cloudfront.net/out/v1/46d9cf39b9a84183b8d5022ac8f4bc41/index.mpd",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36",
+      "referer": "https://www.visionplus.id/webclient/live",
+      "headers": "",
+      "drm_id": "drm_4",
+      "backup_streams": []
+    },
+    {
+      "name": "SPOTV",
+      "category": "SPORTS",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_spotv.png",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
+      "referer": "https://cignalplay.com/",
+      "headers": "{\"Origin\": \"https://cignalplay.com\"}",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "SPOTV 2",
+      "category": "SPORTS",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_spotv2.png",
+      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
+      "referer": "https://cignalplay.com/",
+      "headers": "{\"Origin\": \"https://cignalplay.com\"}",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "BBC Earth",
+      "category": "Knowledge",
+      "logo_url": "https://www.visionplus.id/images/repository/863/576863-SQUARE-l.jpg",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/bbcearth/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "CGTN Documentary",
+      "category": "Knowledge",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cgtndocumentary.png",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/cgtndoc/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "Crime Investigation",
+      "category": "Knowledge",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_crime+investigation.png",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/crimeinvest/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "Dens Knowledge",
+      "category": "Knowledge",
+      "logo_url": "https://pic.dens.tv/tv_183x174/1701335366_square.jpg",
+      "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/h/h218/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "Global Trekker",
+      "category": "Knowledge",
+      "logo_url": "https://www.visionplus.id/images/repository/907/576907-SQUARE-l.jpg",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/globetrekker/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "History",
+      "category": "Knowledge",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_history.png",
+      "stream_url": "https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "Love Nature",
+      "category": "Knowledge",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_lovenature.png",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/lovenature/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
+      "name": "Outdoor Channel",
+      "category": "Knowledge",
+      "logo_url": "https://www.visionplus.id/images/repository/862/576862-SQUARE-l.jpg",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/outdoor/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
     }
-    if referer:
-        headers["Referer"] = referer
-
-    for method in ("HEAD", "GET"):
-        try:
-            req_headers = dict(headers)
-            if method == "GET":
-                req_headers["Range"] = "bytes=0-1024"
-            req = urllib.request.Request(url, headers=req_headers, method=method)
-            with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
-                if 200 <= resp.status < 400:
-                    return True
-        except urllib.error.HTTPError as e:
-            if e.code in (200, 206, 301, 302, 416):
-                return True
-            if method == "HEAD" and e.code in (400, 403, 405):
-                continue
-            return False
-        except Exception:
-            if method == "HEAD":
-                continue
-            return False
-    return False
-
-
-def parse_m3u_content(content: str) -> dict:
-    candidates = {}
-    lines = [line.strip() for line in content.splitlines()]
-
-    cur_name = ""
-    cur_logo = ""
-    cur_ua = ""
-    cur_referer = ""
-    cur_headers = {}
-    cur_drm_type = ""
-    cur_drm_key = ""
-
-    for line in lines:
-        if not line or line.upper() == "#EXTM3U":
-            continue
-
-        if line.upper().startswith("#EXTINF"):
-            cur_ua = ""
-            cur_referer = ""
-            cur_headers = {}
-            cur_drm_type = ""
-            cur_drm_key = ""
-
-            logo_match = re.search(
-                r'tvg-logo\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s,]+))',
-                line,
-                re.IGNORECASE,
-            )
-            cur_logo = (
-                (logo_match.group(1) or logo_match.group(2) or logo_match.group(3) or "").strip()
-                if logo_match
-                else ""
-            )
-
-            comma_idx = line.rfind(",")
-            if comma_idx != -1:
-                cur_name = line[comma_idx + 1:].strip()
-            else:
-                name_match = re.search(
-                    r'tvg-name\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', line, re.IGNORECASE
-                )
-                cur_name = (
-                    (name_match.group(1) or name_match.group(2) or "").strip()
-                    if name_match
-                    else ""
-                )
-
-        elif line.upper().startswith("#EXTVLCOPT:"):
-            opt = line[len("#EXTVLCOPT:"):].strip()
-            ol = opt.lower()
-            if ol.startswith("http-user-agent="):
-                cur_ua = opt.split("=", 1)[1].strip()
-            elif ol.startswith("http-referrer=") or ol.startswith("http-referer="):
-                cur_referer = opt.split("=", 1)[1].strip()
-            elif ol.startswith("http-origin="):
-                cur_headers["Origin"] = opt.split("=", 1)[1].strip()
-
-        elif line.upper().startswith("#KODIPROP:"):
-            prop = line[len("#KODIPROP:"):].strip()
-            pl = prop.lower()
-            if pl.startswith("inputstream.adaptive.license_type="):
-                cur_drm_type = prop.split("=", 1)[1].strip()
-            elif pl.startswith("inputstream.adaptive.license_key="):
-                cur_drm_key = prop.split("=", 1)[1].strip()
-            elif pl.startswith("inputstream.adaptive.stream_headers="):
-                hdrs = prop.split("=", 1)[1].strip()
-                for param in hdrs.split("&"):
-                    if "=" in param:
-                        k, v = param.split("=", 1)
-                        kl = k.strip().lower()
-                        if kl == "user-agent":
-                            cur_ua = v.strip()
-                        elif kl == "referer":
-                            cur_referer = v.strip()
-                        else:
-                            cur_headers[k.strip()] = v.strip()
-
-        elif not line.startswith("#"):
-            raw_url = line
-            if "|" in raw_url:
-                base_url, pipe_params = raw_url.split("|", 1)
-                raw_url = base_url.strip()
-                for param in pipe_params.split("&"):
-                    if "=" in param:
-                        k, v = param.split("=", 1)
-                        kl = k.strip().lower()
-                        if kl == "user-agent":
-                            cur_ua = v.strip()
-                        elif kl == "referer":
-                            cur_referer = v.strip()
-                        else:
-                            cur_headers[k.strip()] = v.strip()
-
-            if not raw_url.startswith(("http://", "https://")) or not cur_name:
-                continue
-
-            # Abaikan link dummy/blacklist
-            if is_blacklisted(raw_url):
-                continue
-
-            key = normalize_name(cur_name)
-            candidates.setdefault(key, []).append({
-                "name": cur_name,
-                "logo_url": cur_logo,
-                "stream_url": raw_url,
-                "user_agent": cur_ua,
-                "referer": cur_referer,
-                "headers": json.dumps(cur_headers) if cur_headers else "",
-                "drm_type": cur_drm_type,
-                "drm_key": cur_drm_key,
-            })
-
-            cur_drm_type = ""
-            cur_drm_key = ""
-
-    return candidates
-
-
-def get_or_create_drm_id(drm_list: list, drm_lookup: dict, drm_type: str, drm_key: str) -> str:
-    if not drm_type or not drm_key:
-        return ""
-    pair = (drm_type, drm_key)
-    if pair in drm_lookup:
-        return drm_lookup[pair]
-    drm_id = f"drm_{len(drm_list) + 1}"
-    drm_lookup[pair] = drm_id
-    drm_list.append({
-        "drm_id": drm_id,
-        "drm_type": drm_type,
-        "drm_key": drm_key,
-    })
-    return drm_id
-
-
-def main():
-    if not os.path.exists(PLAYLIST_FILE):
-        print(f"[ERROR] File {PLAYLIST_FILE} tidak ditemukan.")
-        return
-
-    with open(PLAYLIST_FILE, "r", encoding="utf-8") as f:
-        data = json.load(f)
-
-    drm_list = data.get("drm", [])
-    drm_lookup = {
-        (d.get("drm_type", ""), d.get("drm_key", "")): d.get("drm_id", "")
-        for d in drm_list
-    }
-    channels = data.get("channels", [])
-
-    source_pool = {}
-    for src_url in SOURCES:
-        print(f"[SUMBER] Mengunduh {src_url}...")
-        try:
-            text = fetch_text(src_url)
-            parsed = parse_m3u_content(text)
-            for k, items in parsed.items():
-                source_pool.setdefault(k, []).extend(items)
-        except Exception as e:
-            print(f"[WARN] Gagal mengunduh {src_url}: {e}")
-
-    updated_count = 0
-
-    for ch in channels:
-        name = ch.get("name", "")
-        norm = normalize_name(name)
-        current_url = ch.get("stream_url", "")
-        current_ua = ch.get("user_agent", "")
-        current_ref = ch.get("referer", "")
-
-        # Jangan sentuh URL dari domain yang dilindungi (kecuali link tersebut blacklist)
-        if not is_blacklisted(current_url) and is_protected(current_url):
-            continue
-
-        # Jika stream_url saat ini bukan blacklist dan masih aktif, lewati
-        if not is_blacklisted(current_url) and is_url_alive(current_url, current_ua, current_ref):
-            continue
-
-        print(f"[CEK] {name} -> {current_url}")
-
-        candidates = source_pool.get(norm, [])
-        found_replacement = None
-
-        for cand in candidates:
-            if cand["stream_url"] == current_url or is_blacklisted(cand["stream_url"]):
-                continue
-            if is_url_alive(cand["stream_url"], cand["user_agent"], cand["referer"]):
-                found_replacement = cand
-                break
-
-        if found_replacement:
-            new_drm_id = get_or_create_drm_id(
-                drm_list,
-                drm_lookup,
-                found_replacement["drm_type"],
-                found_replacement["drm_key"],
-            )
-
-            ch["stream_url"] = found_replacement["stream_url"]
-            if found_replacement["user_agent"]:
-                ch["user_agent"] = found_replacement["user_agent"]
-            ch["referer"] = found_replacement["referer"]
-            ch["headers"] = found_replacement["headers"]
-            ch["drm_id"] = new_drm_id
-            if not ch.get("logo_url") and found_replacement["logo_url"]:
-                ch["logo_url"] = found_replacement["logo_url"]
-
-            updated_count += 1
-            print(f"  [UPDATE] Diganti dengan -> {found_replacement['stream_url']}")
-        else:
-            # Jika tidak ada pengganti baru, coba promosi dari backup_streams jika ada yang bukan blacklist
-            backups = ch.get("backup_streams", [])
-            valid_backup = next(
-                (b for b in backups if not is_blacklisted(b.get("stream_url", ""))),
-                None,
-            )
-            if is_blacklisted(current_url) and valid_backup:
-                ch["stream_url"] = valid_backup["stream_url"]
-                ch["user_agent"] = valid_backup.get("user_agent", current_ua)
-                ch["referer"] = valid_backup.get("referer", "")
-                ch["headers"] = valid_backup.get("headers", "")
-                ch["drm_id"] = valid_backup.get("drm_id", "")
-                updated_count += 1
-                print(f"  [FALLBACK] Dipindah dari backup -> {ch['stream_url']}")
-            else:
-                print(f"  [GAGAL] Tidak menemukan pengganti yang hidup untuk {name}")
-
-    data["drm"] = drm_list
-    data["channels"] = channels
-
-    if updated_count > 0:
-        with open(PLAYLIST_FILE, "w", encoding="utf-8") as f:
-            json.dump(data, f, indent=2, ensure_ascii=False)
-        print(f"[SELESAI] {updated_count} channel berhasil diperbarui.")
-    else:
-        print("[SELESAI] Tidak ada perubahan URL yang perlu disimpan.")
-
-
-if __name__ == "__main__":
-    main()
+  ]
+}
