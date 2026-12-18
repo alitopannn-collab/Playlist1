@@ -1,26 +1,31 @@
 import json
 import os
 import re
-import urllib.request
-import urllib.error
 import ssl
+import urllib.error
+import urllib.request
 
-PLAYLIST_FILE = "playlist_merged.json"
+WHITELIST_FILE = "channels_whitelist.json"
+OUTPUT_FILE = "playlist_merged.json"
 
+# Urutan prioritas sumber:
+# 1. iptv-org Indonesia (paling bersih & bebas link dummy)
+# 2. 3 sumber komunitas Indonesia (untuk channel lokal/olahraga/DRM)
 SOURCES = [
+    "https://iptv-org.github.io/iptv/countries/id.m3u",
     "https://raw.githubusercontent.com/apistech/project/refs/heads/main/IndihomeTV.m3u",
     "https://raw.githubusercontent.com/dhasap/dhanytv/main/dhanytv.m3u",
     "https://raw.githubusercontent.com/bang-joe/update/main/Playlist",
 ]
 
-# Daftar URL/domain sampah atau video dummy yang WAJIB diabaikan
+# Link dummy/placeholder yang wajib dibuang
 BLACKLIST_KEYWORDS = [
     "files.catbox.moe",
     "scx9sh.mp4",
-    ".mp4",  # Hindari video statis mp4 menggantikan live TV (m3u8/mpd)
+    ".mp4",
 ]
 
-# Domain yang sering geo-block di server GitHub (jangan dianggap mati / jangan ditimpa)
+# Domain Indonesia yang rawan geo-block di server GitHub (jangan dianggap mati)
 PROTECTED_DOMAINS = [
     "live.cnbcindonesia.com",
     "video.detik.com",
@@ -28,6 +33,7 @@ PROTECTED_DOMAINS = [
     "rctiplus.id",
     "dens.tv",
     "transvision.co.id",
+    "visionplus.id",
 ]
 
 SSL_CTX = ssl.create_default_context()
@@ -63,6 +69,8 @@ def fetch_text(url: str, timeout: int = 15) -> str:
 def is_url_alive(url: str, ua: str = "", referer: str = "", timeout: int = 6) -> bool:
     if not url or not url.startswith(("http://", "https://")) or is_blacklisted(url):
         return False
+    if is_protected(url):
+        return True
 
     headers = {
         "User-Agent": ua or "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0 Safari/537.36"
@@ -187,8 +195,6 @@ def parse_m3u_content(content: str) -> dict:
 
             if not raw_url.startswith(("http://", "https://")) or not cur_name:
                 continue
-
-            # Abaikan link dummy/blacklist
             if is_blacklisted(raw_url):
                 continue
 
@@ -226,21 +232,38 @@ def get_or_create_drm_id(drm_list: list, drm_lookup: dict, drm_type: str, drm_ke
     return drm_id
 
 
+def load_existing_playlist(path: str) -> tuple[list, dict]:
+    """Muat playlist_merged.json lama jika ada dan valid, agar URL yang masih hidup tidak diganti."""
+    if not os.path.exists(path):
+        return [], {}
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        drm_list = data.get("drm", [])
+        existing_map = {
+            normalize_name(ch.get("name", "")): ch for ch in data.get("channels", [])
+        }
+        return drm_list, existing_map
+    except Exception:
+        return [], {}
+
+
 def main():
-    if not os.path.exists(PLAYLIST_FILE):
-        print(f"[ERROR] File {PLAYLIST_FILE} tidak ditemukan.")
+    if not os.path.exists(WHITELIST_FILE):
+        print(f"[ERROR] File {WHITELIST_FILE} tidak ditemukan.")
         return
 
-    with open(PLAYLIST_FILE, "r", encoding="utf-8") as f:
-        data = json.load(f)
+    with open(WHITELIST_FILE, "r", encoding="utf-8") as f:
+        whitelist = json.load(f)
 
-    drm_list = data.get("drm", [])
+    # Muat data lama sebagai pengaman (Opsi C)
+    drm_list, existing_map = load_existing_playlist(OUTPUT_FILE)
     drm_lookup = {
         (d.get("drm_type", ""), d.get("drm_key", "")): d.get("drm_id", "")
         for d in drm_list
     }
-    channels = data.get("channels", [])
 
+    # Unduh sumber sesuai urutan prioritas
     source_pool = {}
     for src_url in SOURCES:
         print(f"[SUMBER] Mengunduh {src_url}...")
@@ -252,81 +275,109 @@ def main():
         except Exception as e:
             print(f"[WARN] Gagal mengunduh {src_url}: {e}")
 
-    updated_count = 0
+    output_channels = []
 
-    for ch in channels:
-        name = ch.get("name", "")
+    for item in whitelist:
+        name = item.get("name", "").strip()
+        category = item.get("category", "Lainnya").strip()
+        logo = item.get("logo_url", "").strip()
+        locked = item.get("locked", False)
         norm = normalize_name(name)
-        current_url = ch.get("stream_url", "")
-        current_ua = ch.get("user_agent", "")
-        current_ref = ch.get("referer", "")
 
-        # Jangan sentuh URL dari domain yang dilindungi (kecuali link tersebut blacklist)
-        if not is_blacklisted(current_url) and is_protected(current_url):
+        # 1. Jika channel DIKUNCI -> pakai langsung tanpa dicek/diubah bot
+        if locked and item.get("stream_url"):
+            output_channels.append({
+                "name": name,
+                "category": category,
+                "logo_url": logo,
+                "stream_url": item["stream_url"],
+                "user_agent": item.get("user_agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"),
+                "referer": item.get("referer", ""),
+                "headers": item.get("headers", ""),
+                "drm_id": item.get("drm_id", ""),
+                "backup_streams": item.get("backup_streams", []),
+            })
+            print(f"[LOCKED] {name} (dikunci, dilewati bot)")
             continue
 
-        # Jika stream_url saat ini bukan blacklist dan masih aktif, lewati
-        if not is_blacklisted(current_url) and is_url_alive(current_url, current_ua, current_ref):
-            continue
-
-        print(f"[CEK] {name} -> {current_url}")
-
-        candidates = source_pool.get(norm, [])
-        found_replacement = None
-
-        for cand in candidates:
-            if cand["stream_url"] == current_url or is_blacklisted(cand["stream_url"]):
+        # 2. Jika channel sudah ada di playlist lama dan URL-nya masih hidup / protected -> pertahankan!
+        old_ch = existing_map.get(norm)
+        if old_ch:
+            old_url = old_ch.get("stream_url", "")
+            old_ua = old_ch.get("user_agent", "")
+            old_ref = old_ch.get("referer", "")
+            if old_url and not is_blacklisted(old_url) and is_url_alive(old_url, old_ua, old_ref):
+                old_ch["name"] = name
+                old_ch["category"] = category
+                if logo:
+                    old_ch["logo_url"] = logo
+                output_channels.append(old_ch)
+                print(f"[AMAN] {name} (masih aktif, tidak disentuh)")
                 continue
-            if is_url_alive(cand["stream_url"], cand["user_agent"], cand["referer"]):
-                found_replacement = cand
-                break
 
-        if found_replacement:
-            new_drm_id = get_or_create_drm_id(
-                drm_list,
-                drm_lookup,
-                found_replacement["drm_type"],
-                found_replacement["drm_key"],
-            )
+        # 3. Channel baru atau URL lama mati -> cari pengganti dari sumber prioritas
+        cands = source_pool.get(norm, [])
+        seen_urls = set()
+        valid_streams = []
 
-            ch["stream_url"] = found_replacement["stream_url"]
-            if found_replacement["user_agent"]:
-                ch["user_agent"] = found_replacement["user_agent"]
-            ch["referer"] = found_replacement["referer"]
-            ch["headers"] = found_replacement["headers"]
-            ch["drm_id"] = new_drm_id
-            if not ch.get("logo_url") and found_replacement["logo_url"]:
-                ch["logo_url"] = found_replacement["logo_url"]
+        for c in cands:
+            url = c["stream_url"]
+            if url in seen_urls or is_blacklisted(url):
+                continue
+            seen_urls.add(url)
 
-            updated_count += 1
-            print(f"  [UPDATE] Diganti dengan -> {found_replacement['stream_url']}")
+            if is_url_alive(url, c["user_agent"], c["referer"]):
+                drm_id = get_or_create_drm_id(drm_list, drm_lookup, c["drm_type"], c["drm_key"])
+                valid_streams.append({
+                    "stream_url": url,
+                    "user_agent": c["user_agent"],
+                    "referer": c["referer"],
+                    "headers": c["headers"],
+                    "drm_id": drm_id,
+                    "logo_url": c["logo_url"],
+                })
+                if len(valid_streams) >= 4:
+                    break
+
+        if valid_streams:
+            primary = valid_streams[0]
+            backups = [
+                {
+                    "stream_url": b["stream_url"],
+                    "user_agent": b["user_agent"],
+                    "referer": b["referer"],
+                    "headers": b["headers"],
+                    "drm_id": b["drm_id"],
+                }
+                for b in valid_streams[1:]
+            ]
+            output_channels.append({
+                "name": name,
+                "category": category,
+                "logo_url": logo or primary["logo_url"],
+                "stream_url": primary["stream_url"],
+                "user_agent": primary["user_agent"],
+                "referer": primary["referer"],
+                "headers": primary["headers"],
+                "drm_id": primary["drm_id"],
+                "backup_streams": backups,
+            })
+            print(f"[UPDATE] {name} -> {primary['stream_url']} (+{len(backups)} backup)")
         else:
-            # Jika tidak ada pengganti baru, coba promosi dari backup_streams jika ada yang bukan blacklist
-            backups = ch.get("backup_streams", [])
-            valid_backup = next(
-                (b for b in backups if not is_blacklisted(b.get("stream_url", ""))),
-                None,
-            )
-            if is_blacklisted(current_url) and valid_backup:
-                ch["stream_url"] = valid_backup["stream_url"]
-                ch["user_agent"] = valid_backup.get("user_agent", current_ua)
-                ch["referer"] = valid_backup.get("referer", "")
-                ch["headers"] = valid_backup.get("headers", "")
-                ch["drm_id"] = valid_backup.get("drm_id", "")
-                updated_count += 1
-                print(f"  [FALLBACK] Dipindah dari backup -> {ch['stream_url']}")
-            else:
-                print(f"  [GAGAL] Tidak menemukan pengganti yang hidup untuk {name}")
+            # Jangan hapus channel walaupun belum ketemu pengganti
+            if old_ch:
+                output_channels.append(old_ch)
+            print(f"[GAGAL] Tidak ketemu pengganti aktif untuk: {name} (dipertahankan)")
 
-    data["drm"] = drm_list
-    data["channels"] = channels
+    result = {
+        "drm": drm_list,
+        "channels": output_channels,
+    }
 
-    if updated_count > 0:
-        with open(PLAYLIST_FILE, "w", encoding="utf-8") as f:
-            json.dump(data, f, indent=2, ensure_ascii=False)
-        print(f"[SELESAI] {updated_count} channel berhasil diperbarui.")
-    else:
-        print("[SELESAI] Tidak ada perubahan URL yang perlu disimpan.")
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        json.dump(result, f, indent=2, ensure_ascii=False)
+
+    print(f"[SELESAI] {OUTPUT_FILE} siap dengan {len(output_channels)} channel dan {len(drm_list)} DRM key.")
 
 
 if __name__ == "__main__":
