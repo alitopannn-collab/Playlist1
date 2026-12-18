@@ -220,14 +220,14 @@
       "name": "Garuda TV",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
-      "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+      "stream_url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
       "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
         {
-          "stream_url": "https://files.catbox.moe/scx9sh.mp4",
+          "stream_url": "https://files.catbox.moe/sc",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
           "referer": "",
           "headers": "",
