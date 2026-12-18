@@ -1,5 +1,26 @@
 {
-  "drm": [],
+  "drm": ["drm": [
+    {
+      "drm_id": "drm_1",
+      "drm_type": "org.w3.clearkey",
+      "drm_key": "6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9"
+    },
+    {
+      "drm_id": "drm_2",
+      "drm_type": "com.widevine.alpha",
+      "drm_key": "https://boti.my.id/saya.suka?id=89&type=fitnah"
+    },
+    {
+      "drm_id": "drm_3",
+      "drm_type": "com.widevine.alpha",
+      "drm_key": "https://boti.my.id/saya.suka?id=119&type=fitnah"
+    },
+    {
+      "drm_id": "drm_4",
+      "drm_type": "com.widevine.alpha",
+      "drm_key": "https://boti.my.id/saya.suka?id=120&type=fitnah"
+    }
+  ],
   "channels": [
     {
       "name": "Trans7",
