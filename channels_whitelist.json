@@ -63,13 +63,18 @@
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
     "referer": "",
     "headers": "",
-    "drm_id": ""
+    "drm_id": "",
   },
   {
     "name": "MNCTV",
     "category": "Nasional",
     "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg",
-    "locked": false
+    "locked": true,
+    "stream_url": "https://astatv.karaa.web.id/api/s/9.m3u8",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "referer": "",
+    "headers": "",
+    "drm_id": ""
   },
   {
     "name": "MAGNA TV",
@@ -141,7 +146,12 @@
     "name": "GTV",
     "category": "Nasional",
     "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_GTV-180x180_2025_11_06_13_07_56.jpg",
-    "locked": false
+    "locked": true,
+    "stream_url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://www.rctiplus.com/",
+    "headers": "",
+    "drm_id": ""
   },
   {
     "name": "SCTV",
@@ -169,7 +179,12 @@
     "name": "RCTI",
     "category": "Nasional",
     "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_RCTI-180x180_2025_11_06_13_09_06.jpg",
-    "locked": false
+    "locked": true,
+    "stream_url": "https://astatv.karaa.web.id/api/s/6.m3u8",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://www.rctiplus.com/",
+    "headers": "",
+    "drm_id": ""
   },
   {
     "name": "MDTV",
