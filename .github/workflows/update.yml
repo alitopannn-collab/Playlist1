@@ -2,7 +2,7 @@ name: Auto Update Playlist
 
 on:
   schedule:
-    - cron: '0 */12 * * *' #Jalan otomatis setiap 12 jam
+    - cron: '0 */6 * * *' #Jalan otomatis setiap 12 jam
   workflow_dispatch:  #Tombol manual di tab Actions
 
 permissions:
