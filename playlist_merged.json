@@ -260,7 +260,7 @@
       "name": "RCTI",
       "category": "Nasional 1",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/rcti.png",
-      "stream_url": "https://rplus.inisemar.my.id/rcti.m3u8",
+      "stream_url": "https://astatv.karaa.web.id/api/s/6.m3u8",
       "user_agent": "android-R+",
       "referer": "https://www.rctiplus.com/",
       "headers": "",
@@ -274,7 +274,7 @@
           "drm_id": ""
         },
         {
-          "stream_url": "https://astatv.karaa.web.id/api/s/6.m3u8",
+          "stream_url": "https://rplus.inisemar.my.id/rcti.m3u8",
           "user_agent": "android-R+",
           "referer": "https://www.rctiplus.com/",
           "headers": "",
@@ -365,6 +365,14 @@
       "headers": "",
       "drm_id": "",
       "backup_streams": [
+
+         {
+          "stream_url": "https://astatv.karaa.web.id/api/s/9.m3u8",
+          "user_agent": "android-R+",
+          "referer": "https://www.rctiplus.com/",
+          "headers": "",
+          "drm_id": ""
+        },
         {
           "stream_url": "https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv",
           "user_agent": "android-R+",
@@ -399,7 +407,7 @@
       "drm_id": "",
       "backup_streams": [
          {
-          "stream_url": "https://astatv.karaa.web.id/api/s/6.m3u8",
+          "stream_url": "",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
           "referer": "https://www.rctiplus.com/",
           "headers": "",
