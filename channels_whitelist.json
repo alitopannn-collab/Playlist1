@@ -186,7 +186,12 @@
     "name": "Mentari TV",
     "category": "Nasional",
     "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
-    "locked": false
+    "locked": true, 
+    "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "http://www.vidio.com",
+    "headers": "",
+    "drm_id": ""
   },
   {
     "name": "Moji",
