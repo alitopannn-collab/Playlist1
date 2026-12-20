@@ -6,7 +6,7 @@ import urllib.error
 import urllib.request
 
 WHITELIST_FILE = "channels_whitelist.json"
-OUTPUT_FILE = "playlist_merged1.json"
+OUTPUT_FILE = "playlist_merged.json"
 
 # Urutan prioritas sumber:
 # 1. iptv-org Indonesia (paling bersih & bebas link dummy)
