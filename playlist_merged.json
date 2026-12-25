@@ -170,13 +170,6 @@
       "drm_id": "",
       "backup_streams": [
         {
-          "stream_url": "https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8",
-          "user_agent": "android-R+",
-          "referer": "https://www.rctiplus.com/",
-          "headers": "",
-          "drm_id": ""
-        }, 
-        {
           "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TU5DVFY/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
           "referer": "https://www.cubmu.com/",
@@ -206,8 +199,8 @@
     },
     {
       "name": "Garuda TV",
-      "category": "Nasional",
-      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/garudatv.jpg",
       "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/s/s14/index.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
       "referer": "",
@@ -382,39 +375,18 @@
       "name": "Indosiar",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png",
-      "stream_url": "https://vidsemar.pages.dev/terraluna3/205.mpd",
-      "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-      "referer": "https://www.vidio.com/",
+      "stream_url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/512.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": " ",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
         {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
           "referer": "https://www.rctiplus.com/",
           "headers": "",
           "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SW5kb3NpYXI/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://www.cubmu.com/",
-          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
-          "drm_id": "drm_2"
         }
       ]
     },
@@ -1853,8 +1825,8 @@
     },
     {
       "name": "CNN Indonesia",
-      "category": "Nasional 1",
-      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/cnn5.png",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cnnindonesia.png",
       "stream_url": "https://video.detik.com/livecnn/smil:cnntv.smil/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
       "referer": "",
@@ -1912,8 +1884,8 @@
     },
     {
       "name": "RCTI",
-      "category": "Nasional 1",
-      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/rcti.png",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_RCTI-180x180_2025_11_06_13_09_06.jpg",
       "stream_url": "https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
       "referer": "https://www.visionplus.id/",
@@ -1923,7 +1895,7 @@
     },
     {
       "name": "SCTV HD",
-      "category": "Nasional",
+      "category": "Nasional 1",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/sctv.png",
       "stream_url": "https://vidsemar.pages.dev/terraluna3/204.mpd",
       "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
@@ -1942,41 +1914,20 @@
     },
     {
       "name": "Indosiar",
-      "category": "Nasional",
-      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png",
-      "stream_url": "https://vidsemar.pages.dev/terraluna3/205.mpd",
-      "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-      "referer": "https://www.vidio.com/",
+      "category": "Nasional 1",
+      "logo_url": "https://www.visionplus.id/images/repository/068/569068-LOGO-m.png",
+      "stream_url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/512.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": " ",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
         {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
           "referer": "https://www.rctiplus.com/",
           "headers": "",
           "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SW5kb3NpYXI/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://www.cubmu.com/",
-          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
-          "drm_id": "drm_2"
         }
       ]
     },
@@ -2363,8 +2314,8 @@
     },
     {
       "name": "Garuda TV",
-      "category": "Nasional 1",
-      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/garudatv.jpg",
       "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/s/s14/index.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
       "referer": "",
@@ -2374,7 +2325,7 @@
     },
     {
       "name": "JTV",
-      "category": "Nasional 1",
+      "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jtv.png",
       "stream_url": "https://dsgtq5sngxkde.cloudfront.net/jtv/index.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
@@ -3603,8 +3554,8 @@
     },
     {
       "name": "Garuda TV",
-      "category": "Nasional",
-      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/garudatv.jpg",
       "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/s/s14/index.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
       "referer": "",
@@ -3942,39 +3893,18 @@
       "name": "Indosiar",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png",
-      "stream_url": "https://vidsemar.pages.dev/terraluna3/205.mpd",
-      "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-      "referer": "https://www.vidio.com/",
+      "stream_url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/512.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": " ",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
         {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
           "referer": "https://www.rctiplus.com/",
           "headers": "",
           "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SW5kb3NpYXI/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://www.cubmu.com/",
-          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
-          "drm_id": "drm_2"
         }
       ]
     },
@@ -3982,39 +3912,18 @@
       "name": "Indosiar",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png",
-      "stream_url": "https://vidsemar.pages.dev/terraluna3/205.mpd",
-      "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-      "referer": "https://www.vidio.com/",
+      "stream_url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/512.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": " ",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
         {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
           "referer": "https://www.rctiplus.com/",
           "headers": "",
           "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SW5kb3NpYXI/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://www.cubmu.com/",
-          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
-          "drm_id": "drm_2"
         }
       ]
     },
@@ -5757,8 +5666,8 @@
     },
     {
       "name": "CNN Indonesia",
-      "category": "Nasional 1",
-      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/cnn5.png",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cnnindonesia.png",
       "stream_url": "https://video.detik.com/livecnn/smil:cnntv.smil/playlist.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
       "referer": "",
@@ -5816,8 +5725,8 @@
     },
     {
       "name": "RCTI",
-      "category": "Nasional 1",
-      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/rcti.png",
+      "category": "Nasional",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_RCTI-180x180_2025_11_06_13_09_06.jpg",
       "stream_url": "https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
       "referer": "https://www.visionplus.id/",
@@ -5827,7 +5736,7 @@
     },
     {
       "name": "SCTV HD",
-      "category": "Nasional",
+      "category": "Nasional 1",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/sctv.png",
       "stream_url": "https://vidsemar.pages.dev/terraluna3/204.mpd",
       "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
@@ -5846,41 +5755,20 @@
     },
     {
       "name": "Indosiar",
-      "category": "Nasional",
-      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png",
-      "stream_url": "https://vidsemar.pages.dev/terraluna3/205.mpd",
-      "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-      "referer": "https://www.vidio.com/",
+      "category": "Nasional 1",
+      "logo_url": "https://www.visionplus.id/images/repository/068/569068-LOGO-m.png",
+      "stream_url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/512.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": " ",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
         {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
           "referer": "https://www.rctiplus.com/",
           "headers": "",
           "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SW5kb3NpYXI/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://www.cubmu.com/",
-          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
-          "drm_id": "drm_2"
         }
       ]
     },
@@ -6267,8 +6155,8 @@
     },
     {
       "name": "Garuda TV",
-      "category": "Nasional 1",
-      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/garudatv.jpg",
       "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/s/s14/index.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
       "referer": "",
@@ -6278,7 +6166,7 @@
     },
     {
       "name": "JTV",
-      "category": "Nasional 1",
+      "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jtv.png",
       "stream_url": "https://dsgtq5sngxkde.cloudfront.net/jtv/index.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
@@ -7507,8 +7395,8 @@
     },
     {
       "name": "Garuda TV",
-      "category": "Nasional",
-      "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
+      "category": "Daerah",
+      "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/garudatv.jpg",
       "stream_url": "https://op-flashcon-digdayahd-1.dens.tv/s/s14/index.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
       "referer": "",
@@ -7846,39 +7734,18 @@
       "name": "Indosiar",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png",
-      "stream_url": "https://vidsemar.pages.dev/terraluna3/205.mpd",
-      "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-      "referer": "https://www.vidio.com/",
+      "stream_url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/512.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": " ",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
         {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
           "referer": "https://www.rctiplus.com/",
           "headers": "",
           "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SW5kb3NpYXI/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://www.cubmu.com/",
-          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
-          "drm_id": "drm_2"
         }
       ]
     },
@@ -7886,39 +7753,18 @@
       "name": "Indosiar",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png",
-      "stream_url": "https://vidsemar.pages.dev/terraluna3/205.mpd",
-      "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-      "referer": "https://www.vidio.com/",
+      "stream_url": "https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "",
       "headers": "",
       "drm_id": "",
       "backup_streams": [
-        {
-          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/512.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
-        {
-          "stream_url": " ",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        },
         {
           "stream_url": "https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
           "referer": "https://www.rctiplus.com/",
           "headers": "",
           "drm_id": ""
-        },
-        {
-          "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SW5kb3NpYXI/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://www.cubmu.com/",
-          "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
-          "drm_id": "drm_2"
         }
       ]
     },
