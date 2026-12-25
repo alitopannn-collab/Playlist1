@@ -63,18 +63,13 @@
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
     "referer": "",
     "headers": "",
-    "drm_id": "",
+    "drm_id": ""
   },
   {
     "name": "MNCTV",
     "category": "Nasional",
     "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg",
-    "locked": true,
-    "stream_url": "https://astatv.karaa.web.id/api/s/9.m3u8",
-    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-    "referer": "",
-    "headers": "",
-    "drm_id": ""
+    "locked": false
   },
   {
     "name": "MAGNA TV",
@@ -91,12 +86,7 @@
     "name": "Garuda TV",
     "category": "Nasional",
     "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
-    "locked": false,
-    "stream_url": "https://hgmtv.com:19360/garudatvlivestreaming/720p.m3u8",
-    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-    "referer": "",
-    "headers": "",
-    "drm_id": ""
+    "locked": false
   },
   {
     "name": "Berita Satu",
@@ -146,12 +136,7 @@
     "name": "GTV",
     "category": "Nasional",
     "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_GTV-180x180_2025_11_06_13_07_56.jpg",
-    "locked": true,
-    "stream_url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
-    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-    "referer": "https://www.rctiplus.com/",
-    "headers": "",
-    "drm_id": ""
+    "locked": false
   },
   {
     "name": "SCTV",
@@ -179,12 +164,7 @@
     "name": "RCTI",
     "category": "Nasional",
     "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_RCTI-180x180_2025_11_06_13_09_06.jpg",
-    "locked": true,
-    "stream_url": "https://astatv.karaa.web.id/api/s/6.m3u8",
-    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-    "referer": "https://www.rctiplus.com/",
-    "headers": "",
-    "drm_id": ""
+    "locked": false
   },
   {
     "name": "MDTV",
@@ -201,12 +181,7 @@
     "name": "Mentari TV",
     "category": "Nasional",
     "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
-    "locked": true, 
-    "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-    "referer": "http://www.vidio.com",
-    "headers": "",
-    "drm_id": ""
+    "locked": false
   },
   {
     "name": "Moji",
@@ -2067,6 +2042,1134 @@
     "name": "Outdoor Channel",
     "category": "Knowledge",
     "logo_url": "https://www.visionplus.id/images/repository/862/576862-SQUARE-l.jpg",
+    "locked": false
+  },
+  {
+    "name": "Trans7",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/trans7.png",
+    "locked": false
+  },
+  {
+    "name": "Trans TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/transtv.png",
+    "locked": false
+  },
+  {
+    "name": "TVOne",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tvone.png",
+    "locked": false
+  },
+  {
+    "name": "iNews",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/inews.png",
+    "locked": false
+  },
+  {
+    "name": "Kompas TV HD",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/kompastv.png",
+    "locked": false
+  },
+  {
+    "name": "Metro TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/metrotv5.png",
+    "locked": false
+  },
+  {
+    "name": "CNN Indonesia",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/cnn5.png",
+    "locked": false
+  },
+  {
+    "name": "CNBC Indonesia",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/cnbc5.png",
+    "locked": false
+  },
+  {
+    "name": "RCTI",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/rcti.png",
+    "locked": false
+  },
+  {
+    "name": "SCTV HD",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/sctv.png",
+    "locked": false
+  },
+  {
+    "name": "Indosiar",
+    "category": "Nasional 1",
+    "logo_url": "https://www.visionplus.id/images/repository/068/569068-LOGO-m.png",
+    "locked": false
+  },
+  {
+    "name": "MNC TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mnctv.png",
+    "locked": false
+  },
+  {
+    "name": "GTV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/gtv.png",
+    "locked": false
+  },
+  {
+    "name": "MD TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mdtv.png",
+    "locked": false
+  },
+  {
+    "name": "IDX Channel",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_IDX-180x180_2025_11_06_13_10_27.jpg",
+    "locked": false
+  },
+  {
+    "name": "Berita Satu",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/berita15.png",
+    "locked": false
+  },
+  {
+    "name": "KOMPAS TV",
+    "category": "Nasional 1",
+    "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAm1RRha7RzatlVdKWpgUFYSPdFUa-leey025I9K4vpEzhOLim_nWG_YF3&s=10",
+    "locked": false
+  },
+  {
+    "name": "RTV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/rtv.png",
+    "locked": false
+  },
+  {
+    "name": "Mentari TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
+    "locked": false
+  },
+  {
+    "name": "Moji tv",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/moji.png",
+    "locked": false
+  },
+  {
+    "name": "Nusantara TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/ntv5.png",
+    "locked": false
+  },
+  {
+    "name": "TVRI Sports",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tvrispt.png",
+    "locked": false
+  },
+  {
+    "name": "ANTV HD",
+    "category": "Nasional 1",
+    "logo_url": "https://www.visionplus.id/images/repository/820/513820-LOGO-m.png",
+    "locked": false
+  },
+  {
+    "name": "SIN PO TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/shinpo5.png",
+    "locked": false
+  },
+  {
+    "name": "Indosiana TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/indosiana5.png",
+    "locked": false
+  },
+  {
+    "name": "DAAI TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/daai.png",
+    "locked": false
+  },
+  {
+    "name": "MAGNA TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/magna.png",
+    "locked": false
+  },
+  {
+    "name": "Garuda TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
+    "locked": false
+  },
+  {
+    "name": "JTV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jtv.png",
+    "locked": false
+  },
+  {
+    "name": "Channel Jowo",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jowo.png",
+    "locked": false
+  },
+  {
+    "name": "Dhoho TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dhoho5.png",
+    "locked": false
+  },
+  {
+    "name": "HANACARAKA TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/hanacaraka.png",
+    "locked": false
+  },
+  {
+    "name": "Muslim TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/muslimtv.png",
+    "locked": false
+  },
+  {
+    "name": "TV 9 NUSANTARA",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tv9.png",
+    "locked": false
+  },
+  {
+    "name": "TV MU",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tvmui.png",
+    "locked": false
+  },
+  {
+    "name": "Life TV",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/lifetv.png",
+    "locked": false
+  },
+  {
+    "name": "TVRI Nasional",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tvri.png",
+    "locked": false
+  },
+  {
+    "name": "TVRI Sport",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tvrispt.png",
+    "locked": false
+  },
+  {
+    "name": "TVRI Jakarta",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tvri.png",
+    "locked": false
+  },
+  {
+    "name": "TVRI World",
+    "category": "Nasional 1",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tvri.png",
+    "locked": false
+  },
+  {
+    "name": "UFC",
+    "category": "Nasional 1",
+    "logo_url": "https://www.pngall.com/wp-content/uploads/13/UFC-Logo-PNG-Picture.png",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Arabia 1",
+    "category": "beIN Sports",
+    "logo_url": "https://i.imgur.com/S5kClAk.jpeg",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Arabia 2",
+    "category": "beIN Sports",
+    "logo_url": "https://i.imgur.com/rQsnQpm.jpeg",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Arabia 3",
+    "category": "beIN Sports",
+    "logo_url": "https://i.imgur.com/GibgpKE.jpeg",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Arabia 4",
+    "category": "beIN Sports",
+    "logo_url": "https://i.imgur.com/3PMXV5Y.jpeg",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Arabia 5",
+    "category": "beIN Sports",
+    "logo_url": "https://i.imgur.com/K1HjohX.jpeg",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Afc 1",
+    "category": "beIN Sports",
+    "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ZOEGY9CVjxPQjuYzlCsyRyQBKFtK4tRWRVUvJ6htWA&s=10",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Haber HD TR",
+    "category": "beIN Sports",
+    "logo_url": "http://epg.one/img2/2618.png",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports 1 HD QA",
+    "category": "beIN Sports",
+    "logo_url": "http://epg.one/img/3047.png",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports 3 HD QA",
+    "category": "beIN Sports",
+    "logo_url": "http://epg.one/img/3048.png",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports 4 HD QA",
+    "category": "beIN Sports",
+    "logo_url": "http://epg.one/img/3049.png",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports 6 HD QA",
+    "category": "beIN Sports",
+    "logo_url": "http://epg.one/img/3051.png",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports 7 HD QA",
+    "category": "beIN Sports",
+    "logo_url": "http://epg.one/img/3052.png",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports 1 HD TR",
+    "category": "beIN Sports",
+    "logo_url": "http://epg.one/img/3047.png",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports 2 HD TR",
+    "category": "beIN Sports",
+    "logo_url": "http://epg.one/img/3874.png",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports 3 HD TR",
+    "category": "beIN Sports",
+    "logo_url": "http://epg.one/img/3048.png",
+    "locked": false
+  },
+  {
+    "name": "Bein Sports Extra HD",
+    "category": "beIN Sports",
+    "logo_url": "https://resizer-acm.eco.astro.com.my/tr:w-640,q:75/https://dj7fdt04hl8tv.cloudfront.net/acm/media/product/bein/bein_sports-app-logo-v2.png",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Australia 1",
+    "category": "beIN Sports",
+    "logo_url": "https://i.imgur.com/S5kClAk.jpeg",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Australia 2",
+    "category": "beIN Sports",
+    "logo_url": "https://i.imgur.com/rQsnQpm.jpeg",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Australia 3",
+    "category": "beIN Sports",
+    "logo_url": "https://i.imgur.com/GibgpKE.jpeg",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Xtra USA",
+    "category": "beIN Sports",
+    "logo_url": "https://i.imgur.com/7m1lLKh.jpeg",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Xtra Ã± USA / En EspaÃ±ol",
+    "category": "beIN Sports",
+    "logo_url": "https://i.imgur.com/GrQmJYs.jpeg",
+    "locked": false
+  },
+  {
+    "name": "Trans7",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_trans7.png",
+    "locked": false
+  },
+  {
+    "name": "Trans7",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_trans7.png",
+    "locked": false
+  },
+  {
+    "name": "Trans7",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_trans7.png",
+    "locked": false
+  },
+  {
+    "name": "TransTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_transtv.png",
+    "locked": false
+  },
+  {
+    "name": "TransTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_transtv.png",
+    "locked": false
+  },
+  {
+    "name": "TransTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_transtv.png",
+    "locked": false
+  },
+  {
+    "name": "MNCTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg",
+    "locked": false
+  },
+  {
+    "name": "MNCTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg",
+    "locked": false
+  },
+  {
+    "name": "iNews",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/inews.png",
+    "locked": false
+  },
+  {
+    "name": "Kompas TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_kompastv.png",
+    "locked": false
+  },
+  {
+    "name": "Kompas TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_kompastv.png",
+    "locked": false
+  },
+  {
+    "name": "Kompas TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_kompastv.png",
+    "locked": false
+  },
+  {
+    "name": "TVOne",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvone.png",
+    "locked": false
+  },
+  {
+    "name": "TVOne",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvone.png",
+    "locked": false
+  },
+  {
+    "name": "TVOne",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvone.png",
+    "locked": false
+  },
+  {
+    "name": "Metro TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_metrotv.png",
+    "locked": false
+  },
+  {
+    "name": "Metro TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_metrotv.png",
+    "locked": false
+  },
+  {
+    "name": "Metro TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_metrotv.png",
+    "locked": false
+  },
+  {
+    "name": "MAGNA TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/magna.png",
+    "locked": false
+  },
+  {
+    "name": "Garuda TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/garuda.png",
+    "locked": false
+  },
+  {
+    "name": "Berita Satu",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_BERITA_SATU_(Color)_2025_10_24_11_52_17.jpg",
+    "locked": false
+  },
+  {
+    "name": "Berita Satu",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_BERITA_SATU_(Color)_2025_10_24_11_52_17.jpg",
+    "locked": false
+  },
+  {
+    "name": "CNN Indonesia",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cnnindonesia.png",
+    "locked": false
+  },
+  {
+    "name": "CNN Indonesia",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cnnindonesia.png",
+    "locked": false
+  },
+  {
+    "name": "BTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_btv.png",
+    "locked": false
+  },
+  {
+    "name": "BTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_btv.png",
+    "locked": false
+  },
+  {
+    "name": "CNBC Indonesia",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cnbcindonesia.png",
+    "locked": false
+  },
+  {
+    "name": "CNBC Indonesia",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cnbcindonesia.png",
+    "locked": false
+  },
+  {
+    "name": "GTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_GTV-180x180_2025_11_06_13_07_56.jpg",
+    "locked": false
+  },
+  {
+    "name": "GTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_GTV-180x180_2025_11_06_13_07_56.jpg",
+    "locked": false
+  },
+  {
+    "name": "SCTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png",
+    "locked": false
+  },
+  {
+    "name": "SCTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png",
+    "locked": false
+  },
+  {
+    "name": "Indosiar",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png",
+    "locked": false
+  },
+  {
+    "name": "Indosiar",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png",
+    "locked": false
+  },
+  {
+    "name": "RCTI",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_RCTI-180x180_2025_11_06_13_09_06.jpg",
+    "locked": false
+  },
+  {
+    "name": "RCTI",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_RCTI-180x180_2025_11_06_13_09_06.jpg",
+    "locked": false
+  },
+  {
+    "name": "MDTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MDTV-180x180-CL_2025_10_08_13_01_28.jpg",
+    "locked": false
+  },
+  {
+    "name": "MDTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MDTV-180x180-CL_2025_10_08_13_01_28.jpg",
+    "locked": false
+  },
+  {
+    "name": "MDTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MDTV-180x180-CL_2025_10_08_13_01_28.jpg",
+    "locked": false
+  },
+  {
+    "name": "Mentari TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
+    "locked": false
+  },
+  {
+    "name": "Moji",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_moji.png",
+    "locked": false
+  },
+  {
+    "name": "Moji",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_moji.png",
+    "locked": false
+  },
+  {
+    "name": "RTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_rtv.png",
+    "locked": false
+  },
+  {
+    "name": "RTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_rtv.png",
+    "locked": false
+  },
+  {
+    "name": "RTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_rtv.png",
+    "locked": false
+  },
+  {
+    "name": "SindoNews",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sindonews.png",
+    "locked": false
+  },
+  {
+    "name": "TVRI",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvri.png",
+    "locked": false
+  },
+  {
+    "name": "TVRI",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvri.png",
+    "locked": false
+  },
+  {
+    "name": "TVRI",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvri.png",
+    "locked": false
+  },
+  {
+    "name": "TVRI World",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_180x180-CL-TVRI-World_2025_11_03_11_11_10.jpg",
+    "locked": false
+  },
+  {
+    "name": "ANTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_antv.png",
+    "locked": false
+  },
+  {
+    "name": "ANTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_antv.png",
+    "locked": false
+  },
+  {
+    "name": "IDX Channel",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_IDX-180x180_2025_11_06_13_10_27.jpg",
+    "locked": false
+  },
+  {
+    "name": "JTV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jtv.png",
+    "locked": false
+  },
+  {
+    "name": "Channel Jowo",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jowo.png",
+    "locked": false
+  },
+  {
+    "name": "Nusantara TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/ntv5.png",
+    "locked": false
+  },
+  {
+    "name": "Dhoho TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dhoho5.png",
+    "locked": false
+  },
+  {
+    "name": "HANACARAKA TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/hanacaraka.png",
+    "locked": false
+  },
+  {
+    "name": "MOTOGP+2",
+    "category": "MOTOGP",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/motogp.png",
+    "locked": false
+  },
+  {
+    "name": "Sky Sport MotoGP",
+    "category": "MOTOGP",
+    "logo_url": "http://103.240.148.55:8080/files/Picon/SKYSPORTMOTOGP.png",
+    "locked": false
+  },
+  {
+    "name": "Sky Sport MotoGP HD IT",
+    "category": "MOTOGP",
+    "logo_url": "http://epg.one/img2/6561.png",
+    "locked": false
+  },
+  {
+    "name": "BRTV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/brtv5.png",
+    "locked": false
+  },
+  {
+    "name": "CarubanTV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/caruban.png",
+    "locked": false
+  },
+  {
+    "name": "DavikaTV Lampung",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/davika.png",
+    "locked": false
+  },
+  {
+    "name": "Dhamma TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dhamma.png",
+    "locked": false
+  },
+  {
+    "name": "Duta TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/dutatv.png",
+    "locked": false
+  },
+  {
+    "name": "Jawapos TV Jakarta",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jawapos2.png",
+    "locked": false
+  },
+  {
+    "name": "JekTV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jektv.png",
+    "locked": false
+  },
+  {
+    "name": "JITV Jogja",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jitv.png",
+    "locked": false
+  },
+  {
+    "name": "Jogja TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/jogjatv.png",
+    "locked": false
+  },
+  {
+    "name": "Kawanua TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/kawanua.png",
+    "locked": false
+  },
+  {
+    "name": "Kilisuci TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/kstv.png",
+    "locked": false
+  },
+  {
+    "name": "Madu TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/madutv.png",
+    "locked": false
+  },
+  {
+    "name": "MQTV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mqtv.png",
+    "locked": false
+  },
+  {
+    "name": "Oxygen TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/oxygen.png",
+    "locked": false
+  },
+  {
+    "name": "PonTV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/pontv.png",
+    "locked": false
+  },
+  {
+    "name": "Radar Tasikmalaya TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/radar.png",
+    "locked": false
+  },
+  {
+    "name": "RRI Net",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/rrinet5.png",
+    "locked": false
+  },
+  {
+    "name": "Riau TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/riautv.png",
+    "locked": false
+  },
+  {
+    "name": "Salira TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/salira.png",
+    "locked": false
+  },
+  {
+    "name": "Sriwijaya TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/sriwijaya.png",
+    "locked": false
+  },
+  {
+    "name": "StaraTV Sumedang",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stara5.png",
+    "locked": false
+  },
+  {
+    "name": "StaraTV Malang",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stara5.png",
+    "locked": false
+  },
+  {
+    "name": "StaraTV Cianjur",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stara5.png",
+    "locked": false
+  },
+  {
+    "name": "StaraTV Bandung",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stara5.png",
+    "locked": false
+  },
+  {
+    "name": "STV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/stv.png",
+    "locked": false
+  },
+  {
+    "name": "TATV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tatv.png",
+    "locked": false
+  },
+  {
+    "name": "TV9 Nusantara",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/tv9.png",
+    "locked": false
+  },
+  {
+    "name": "TV MUI",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mui.png",
+    "locked": false
+  },
+  {
+    "name": "Timor TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/timor5.png",
+    "locked": false
+  },
+  {
+    "name": "Padang TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/padangtv.png",
+    "locked": false
+  },
+  {
+    "name": "Suara Surabaya FM",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/ssfm.png",
+    "locked": false
+  },
+  {
+    "name": "Channel Jowo",
+    "category": "Daerah",
+    "logo_url": "https://pic.dens.tv/tv_183x174/Channel_Jowo_1.jpg",
+    "locked": false
+  },
+  {
+    "name": "DAAI TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_daaitv.png",
+    "locked": false
+  },
+  {
+    "name": "Garuda TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/garudatv.jpg",
+    "locked": false
+  },
+  {
+    "name": "Hanacaraka TV",
+    "category": "Daerah",
+    "logo_url": "https://www.visionplus.id/images/repository/705/243705-LOGO-m.png",
+    "locked": false
+  },
+  {
+    "name": "Indonesiana TV",
+    "category": "Daerah",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indonesianatv.png",
+    "locked": false
+  },
+  {
+    "name": "Magna Channel",
+    "category": "Nasional",
+    "logo_url": "https://pic.dens.tv/tv_183x174/Magna_Channel_1.jpg",
+    "locked": false
+  },
+  {
+    "name": "Oxygen TV",
+    "category": "Nasional",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/oxygenTV.png",
+    "locked": false
+  },
+  {
+    "name": "TNT Sports 1 HD UK",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/2889.png",
+    "locked": false
+  },
+  {
+    "name": "TNT Sports 2 HD UK",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/2890.png",
+    "locked": false
+  },
+  {
+    "name": "TNT Sports 3 HD UK",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/3560.png",
+    "locked": false
+  },
+  {
+    "name": "TNT Sports 4 HD UK",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/3560.png",
+    "locked": false
+  },
+  {
+    "name": "TNT Sports FHD UK",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/2889.png",
+    "locked": false
+  },
+  {
+    "name": "MONOMAX SPORTS",
+    "category": "TNT & EuroSport",
+    "logo_url": "https://i.imgur.com/mRhtasR.png",
+    "locked": false
+  },
+  {
+    "name": "SPOTV ID",
+    "category": "SPORTS",
+    "logo_url": "https://raw.githubusercontent.com/aderandi/iptv-playlist/refs/heads/main/Logo/Spotv.png",
+    "locked": false
+  },
+  {
+    "name": "SPOTV 2 ID",
+    "category": "SPORTS",
+    "logo_url": "https://raw.githubusercontent.com/aderandi/iptv-playlist/refs/heads/main/Logo/Spotv%202.png",
+    "locked": false
+  },
+  {
+    "name": "SPOTV",
+    "category": "SPORTS",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_spotv.png",
+    "locked": false
+  },
+  {
+    "name": "SPOTV 2",
+    "category": "SPORTS",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_spotv2.png",
+    "locked": false
+  },
+  {
+    "name": "BBC Earth",
+    "category": "Knowledge",
+    "logo_url": "https://www.visionplus.id/images/repository/863/576863-SQUARE-l.jpg",
+    "locked": false
+  },
+  {
+    "name": "CGTN Documentary",
+    "category": "Knowledge",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_cgtndocumentary.png",
+    "locked": false
+  },
+  {
+    "name": "Crime Investigation",
+    "category": "Knowledge",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_crime+investigation.png",
+    "locked": false
+  },
+  {
+    "name": "Dens Knowledge",
+    "category": "Knowledge",
+    "logo_url": "https://pic.dens.tv/tv_183x174/1701335366_square.jpg",
+    "locked": false
+  },
+  {
+    "name": "Global Trekker",
+    "category": "Knowledge",
+    "logo_url": "https://www.visionplus.id/images/repository/907/576907-SQUARE-l.jpg",
+    "locked": false
+  },
+  {
+    "name": "History",
+    "category": "Knowledge",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_history.png",
+    "locked": false
+  },
+  {
+    "name": "Love Nature",
+    "category": "Knowledge",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_lovenature.png",
+    "locked": false
+  },
+  {
+    "name": "Outdoor Channel",
+    "category": "Knowledge",
+    "logo_url": "https://www.visionplus.id/images/repository/862/576862-SQUARE-l.jpg",
+    "locked": false
+  },
+  {
+    "name": "CBeebies",
+    "category": "Kids",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_180x180_CBeebies_2025_12_03_10_31_32.jpg",
+    "locked": false
+  },
+  {
+    "name": "DreamWorks",
+    "category": "Kids",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_dreamworks.png",
+    "locked": false
+  },
+  {
+    "name": "Golden Eagle Cartoon",
+    "category": "Kids",
+    "logo_url": "https://pic.dens.tv/tv_183x174/1796789656_square.jpg",
+    "locked": false
+  },
+  {
+    "name": "Kids TV",
+    "category": "Kids",
+    "logo_url": "https://www.visionplus.id/images/repository/868/576868-SQUARE-l.jpg",
+    "locked": false
+  },
+  {
+    "name": "Moonbug",
+    "category": "Kids",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_moonbug%20kids.png",
+    "locked": false
+  },
+  {
+    "name": "Nick Jr.",
+    "category": "Kids",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_nickjr.png",
+    "locked": false
+  },
+  {
+    "name": "Nickelodeon",
+    "category": "Kids",
+    "logo_url": "https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_nick.png",
+    "locked": false
+  },
+  {
+    "name": "Zoo Moo",
+    "category": "Kids",
+    "logo_url": "https://www.visionplus.id/images/repository/871/576871-SQUARE-l.jpg",
+    "locked": false
+  },
+  {
+    "name": "Baby Shark TV (1080p)",
+    "category": "Kids",
+    "logo_url": "https://i.imgur.com/o0DSsY1.png",
     "locked": false
   }
 ]
