@@ -431,17 +431,17 @@
       "name": "Mentari TV",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
-      "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
-      "referer": "http://www.vidio.com",
-      "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/mentari/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
       "drm_id": "",
       "backup_streams": [
         {
-          "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
-          "referer": "http://www.vidio.com",
-          "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/kidstv/512.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
           "drm_id": ""
         }
       ]
@@ -2136,19 +2136,19 @@
     },
     {
       "name": "Mentari TV",
-      "category": "Nasional",
+      "category": "Nasional 1",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
-      "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
-      "referer": "http://www.vidio.com",
-      "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/mentari/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
       "drm_id": "",
       "backup_streams": [
         {
-          "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
-          "referer": "http://www.vidio.com",
-          "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/kidstv/512.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
           "drm_id": ""
         }
       ]
@@ -4031,17 +4031,17 @@
       "name": "Mentari TV",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
-      "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
-      "referer": "http://www.vidio.com",
-      "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/mentari/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
       "drm_id": "",
       "backup_streams": [
         {
-          "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
-          "referer": "http://www.vidio.com",
-          "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/kidstv/512.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
           "drm_id": ""
         }
       ]
@@ -5977,19 +5977,19 @@
     },
     {
       "name": "Mentari TV",
-      "category": "Nasional",
+      "category": "Nasional 1",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
-      "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
-      "referer": "http://www.vidio.com",
-      "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/mentari/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
       "drm_id": "",
       "backup_streams": [
         {
-          "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
-          "referer": "http://www.vidio.com",
-          "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/kidstv/512.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
           "drm_id": ""
         }
       ]
@@ -7872,17 +7872,17 @@
       "name": "Mentari TV",
       "category": "Nasional",
       "logo_url": "https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/mentari.png",
-      "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
-      "referer": "http://www.vidio.com",
-      "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+      "stream_url": "https://dsgtq5sngxkde.cloudfront.net/mentari/index.m3u8",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "referer": "https://www.rctiplus.com/",
+      "headers": "",
       "drm_id": "",
       "backup_streams": [
         {
-          "stream_url": "http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash",
-          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
-          "referer": "http://www.vidio.com",
-          "headers": "{\"Origin\": \"http://www.vidio.com\"}",
+          "stream_url": "https://dsgtq5sngxkde.cloudfront.net/kidstv/512.m3u8",
+          "user_agent": "",
+          "referer": "",
+          "headers": "",
           "drm_id": ""
         }
       ]
