@@ -12,7 +12,7 @@ OUTPUT_FILE = "playlist_merged.json"
 # 1. iptv-org Indonesia (paling bersih & bebas link dummy)
 # 2. 3 sumber komunitas Indonesia (untuk channel lokal/olahraga/DRM)
 SOURCES = [
-    
+    "https://raw.githubusercontent.com/warningfm/project/refs/heads/main/vs1.m3u", 
     "https://raw.githubusercontent.com/bang-joe/update/main/Playlist",
     "https://raw.githubusercontent.com/apistech/project/refs/heads/main/IndihomeTV.m3u",
     "https://raw.githubusercontent.com/dhasap/dhanytv/main/dhanytv.m3u",
