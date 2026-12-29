@@ -1,0 +1,1610 @@
+[
+  {
+    "name": "RCTI",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/5aGd5Nc.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "SCTV HD",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/HwXQJXW.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "MNCTV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "ANTV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/sdrwEQf.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Indosiar HD",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/k3IqSHs.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Metro TV HD",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/Qdzsb1v.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Trans 7",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/sWeXuef.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Trans TV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/AySErC1.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "GTV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/kkQGC04.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "TVOne HD",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/CTqyhF2.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "RTV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/5aNYcSQ.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "MDTV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/WaFICZ4.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Kompas TV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/9lJJAEK.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "iNews",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/M7OFrvF.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "TVRI Nasional HD",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/Ax67v0u.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "MOJI",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/lFAUBcK.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Garuda TV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/HM01rkg.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Nusantara TV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/tQ6itG9.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Mentari TV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/WB2ot4t.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "CNN Indonesia",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/D5zoAFR.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "CNBC Indonesia",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/jmrik3d.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "BTV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/iKHK6tC.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Magna Channel",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/ZpcePba.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Berita Satu",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/Si0yCff.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "TVRI Sport",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/g3hWHhA.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "TVRI World",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/TVeDnBe.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "BN Channel",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/H5CmoZv.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Jawa Pos TV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/iBrOoMG.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "SIN PO TV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/sL29R2J.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "VTV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/sbt6Zwy.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Bali TV",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/48RdW2A.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Channel Jowo",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/JxtgBmg.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "DAAI TV",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/1eaZ3bd.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Elshinta TV",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/9i6ufQh.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "JTV",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/bKLoSVx.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "JAKTV",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/NVODNmw.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Bandung TV",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/9sN7WXU.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Dhoho TV",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/NH6niDL.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "TVRI Jawa Timur",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/1GW0BTz.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "TVKU",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/VLR16Or.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "duta TV",
+    "category": "Local",
+    "logo_url": "https://warningfm.github.io/v3/img/pzwi2WE.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Cartoonito",
+    "category": "Kids",
+    "logo_url": "https://warningfm.github.io/v3/img/zBJF9fu.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Cartoon Network",
+    "category": "Kids",
+    "logo_url": "https://warningfm.github.io/v3/img/SpJXpqF.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "CBeebies",
+    "category": "Kids",
+    "logo_url": "https://warningfm.github.io/v3/img/Cm8aFT9.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Dreamworks HD",
+    "category": "Kids",
+    "logo_url": "https://warningfm.github.io/v3/img/EWwzRJv.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "KidsTV",
+    "category": "Kids",
+    "logo_url": "https://warningfm.github.io/v3/img/wLDm1sN.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Moonbug",
+    "category": "Kids",
+    "logo_url": "https://warningfm.github.io/v3/img/HpQ9BOp.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Nick Jr",
+    "category": "Kids",
+    "logo_url": "https://warningfm.github.io/v3/img/rwoPk1s.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Nickelodeon",
+    "category": "Kids",
+    "logo_url": "https://warningfm.github.io/v3/img/P3ArwFt.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "TG Junior",
+    "category": "Kids",
+    "logo_url": "https://warningfm.github.io/v3/img/iK94SFM.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "ZooMoo",
+    "category": "Kids",
+    "logo_url": "https://warningfm.github.io/v3/img/SopQpKo.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Animax HD",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/9sjx4gG.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Aniplus",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/nQEfdUN.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "CCTV-4",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/Q2dStFM.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Celebrities TV",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/ucstwyq.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Dove",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/kRAIcwb.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Entertainment",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/ZXLmLWm.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Hanacaraka TV",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/4EIsS54.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Indonesiana TV",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/OzEYGDL.png?v=8.8.4.4",
+    "locked": false
+  },
+  {
+    "name": "ION",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/XFrZw3S.png",
+    "locked": false
+  },
+  {
+    "name": "ION MYSTERY",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/fmWR6QN.png",
+    "locked": false
+  },
+  {
+    "name": "ION PLUS",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/7yp83fh.png",
+    "locked": false
+  },
+  {
+    "name": "Lifetime HD",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/pd4Ck0W.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Oxygen TV",
+    "category": "Entertainment",
+    "logo_url": "https://i.imgur.com/nA3Okzz.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "TLC Asia",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/439xgNZ.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "The Indonesia Channel",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/d2xmUp3.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Vision Prime",
+    "category": "Entertainment",
+    "logo_url": "https://warningfm.github.io/v3/img/j6ghLOI.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "AFN",
+    "category": "Lifestyle",
+    "logo_url": "https://warningfm.github.io/v3/img/e7ypN3H.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "BBC Lifestyle",
+    "category": "Lifestyle",
+    "logo_url": "https://warningfm.github.io/v3/img/WhjmYep.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Discovering China",
+    "category": "Lifestyle",
+    "logo_url": "https://warningfm.github.io/v3/img/AKukiai.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "DENS Food Channel",
+    "category": "Lifestyle",
+    "logo_url": "https://warningfm.github.io/v3/img/sE1nCEC.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "DensLifeandStyle",
+    "category": "Lifestyle",
+    "logo_url": "https://warningfm.github.io/v3/img/YPTXCUF.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "FashionTV Asia (HD)",
+    "category": "Lifestyle",
+    "logo_url": "https://warningfm.github.io/v3/img/PYCg6E5.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Food Network",
+    "category": "Lifestyle",
+    "logo_url": "https://warningfm.github.io/v3/img/t7gOZKa.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "HGTV HD",
+    "category": "Lifestyle",
+    "logo_url": "https://warningfm.github.io/v3/img/7G9jZCQ.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "INFAST",
+    "category": "Lifestyle",
+    "logo_url": "https://warningfm.github.io/v3/img/rnvVmz5.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Travelxp HD",
+    "category": "Lifestyle",
+    "logo_url": "https://warningfm.github.io/v3/img/1g1UIEk.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "AlQuran Kareem",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhg1Li8EyKBY5ooLft3mEaM4KlVb6JOc46nsZ30k9gyl7vH_BL7UFnfLnGGgM4vib9tACMwxG_VB7gRXPkNquybTNGHm62KIrQ6LrHuAwSb_MCs_4Fu62lwrj2jKQz-isZBfVL55Hbr9vnQMYZs1l_1zroWY_4g9Lm4RnRmXuyW8wcemDl9bsNLlsskBQqV/s1600/egPVmpw.pn?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Saudi Sunna HD",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiuNhVBR2eZT06htAs8-xKWZZMbQ-H-9VbVhAYzaJcDVQBZSFfkqhhnp8sBZjPA6OVkXTtqo8eVrqBk_CA2Iw5NQI_98sSDeGU3Kg6NrRszMF6IUYXAMKX2Q2Tfo798KN_rhYvxcwo-Z9V5pjpl6dtZweBKyEoCukQVsw5baR8ZRRefspkiE4HiyDNbY5a/s1600/eQV2pHF.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Sharjah Quran HD",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbXHVOi4AdBTYQZnO7XAfjde7vXvPHSudXjzXmojvrA6UatfYRdtt4ExR3twE7idWopAFlLfp5xw4CuOcbYw0mwhzhLMQrPwgyCeYjniNr25iNjr-mTRj_mPdODOmWGGMxhZy3jXN70DZB-AfeJ2_CTQDm-ejmy32QMCQPg3uVGlMxVFulJd1ABBsDFnw/s1600/9l9A9cD.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Bahrain Quran",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1L4ekBkm_spd6kWexdSY9XDDVepDwrFFf7facBvZjOhBJwGVw7ym6oFhOGIPfRSetCdQi_fe3ym49nv-21UGyQiRmzbJcxLuyspid9pGwIN___gRd2M-jGXdbdq5AgA9AHGQ3v8rZ_9tWNpEr4hxGHkONyNQNax6IN_wOGYRhOWb9T_fS2wY70zIIGl0/s1600/GZjb6pg.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Makkah TV",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9lQaMQrxg4MpqDz-wjdPEAwhSPdkWCMIdJCptpibrNKncYnGnW2dW-44wUOgQx-88P35Tv_4wo3tvzr0y-Lu-Y0tCvdpLwa6KmzTYcPoOzTLfpStAYwegOka-tuRtCfvS3YAQuFmWvgyUEej-RV41cUCB2idWQpPqAbLjfvTRkO9IoSJ5mpXAoVHouZIh/s1600/LG4sbWl.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "DMI TV",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwBOvbsJWvJoMMG2Skj87fBDlLqfpOokbIsW2uEPjKsgg0_qm-rxizRBs3KneTmQ-ERnPI6easxJVimwxsJJ9I7aetkL737e9dC33Uv7UHrlA__sF-NABWWOKy_KkPUtVo9Y7qkcssBJB80lMjlFue8UyJkZHmqTj_ZA8cjBJnZQfnVjvHfjmkf4aa4_E/s1600/cgO5MbX.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Muslim TV",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoO3le71CUb1ECJdymyQvJXDBVKLJSzACnKTiUPTKMkupFORlZkr7KskLsiomDxc7mY2_hm3ztlZ_XRpTtutAQqQJK7IJS4LokeR3YecHHZBHvzZ61yyoovZJ3pMndnE9NYli77A10gf0_ftZlJF2uJBMhGfBf9dcoOVnBsglL3Qq47MtbYZOZ4DqAHKdg/s1600/5ik1ZkS.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "TV9 Nusantara",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoNkxlv35JmlMEzpz9dO96GW4JhpSih7w0M5VtE4v6oJ-k1FHNRprQG2KrQtFopsv7-1GqA9q5YO6KBOZrZv0phqgoXeU3QAWesHOQ6zU0OvSGuayc284LQtwwb0t2VnhyuTj-plic-7ansWhp0-Aw9942enEffc66DrI-cjvXZePVXyEgNzDrr7ogy5aH/s1600/Rla7xMR.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "TVMU",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6-AEIEqwlKpyJlDz4FGDSvUBPF5p5JbEuse1pHCT5E8CNGEkcMku3A7v_fXIvGD21x62KKs_y6FrmU7jEmvcOiii7P7Z3iO530lX2Moa6v5AQbXILnv-0u3JI4GNpOAph3fGoFoAch5GQQiSBnTV1uqrTcuUjuCfxYl9sny_r0ZIgmIV1nrnBTocdOh4X/s1600/16J00Be.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "MQTV",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcn3s68zByVqmSoxERoGCEen9l3_m47_5IAk3I5Ynf7RvSwWrSvISas38Y3prb7NiSrGVF6eYaQE9Qz9YiYPwGb99CacIoHw2GKFQcpDXipP954znXXXjBagoO0XoShe5_LVQAZw8yG5DCUz-D11TVye5UBNVgnTJCmlwCm4cMBPNfQygLEUrQgu-4pkRE/s1600/Xemwmoo.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "MUI TV",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi866S3gjBEh-2xwbkT0Hryo-cHL87xQYnEGvjuck8gV2auLanTr54aAGj_tXXV1DmT50HFhkfJO5q7WT3N-INtC_f3YeSrvlOFiOVU62qR3j-exk9NPF6m1yCBgCIhgp9bdxkHtkHZljkE4fFpBpGWjfDQfHI1qD-1RVc1PVyTSjbuNNezZPZpX5IzTwx-/s1600/hzPnJaX.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Rodja TV",
+    "category": "Ukhuwah Islamiyah",
+    "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGKrTEiSlvAS3OzNXI6sZf8EKBbvhWP7aQNv1VpGAA5T8nas3UikzAaaVKQmGGEVsQt9G6kLRg1-lPo7dDW4fHAr6AWTnOGrkP9lghtB1-mfgi891Wg22dJgunIC0idEH0dv8Qf_GbJxQTerkgSX1vtBI_uNX7fu75dMPG1_AfRZn1OWSlgDXqHwBL0LG-/s1600/iTNc5uf.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/q1uytC0.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "beIN SPORTS 2 HD",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/Z6Ct8gG.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "beIN SPORTS 3 HD",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/PN4Owbg.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "beIN SPORTS Xtra",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/p7uBqbs.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "beIN Sports Xtra en Español",
+    "category": "Sports",
+    "logo_url": "https://i.imgur.com/p7uBqbs.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Fight Sports",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/5TtxQOw.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Fox Sports Premium",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/E1jPwsu.png",
+    "locked": false
+  },
+  {
+    "name": "Outside",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/v5wKtPf.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "One Sports",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/Duajhzv.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Premier Sports HD",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/i7GIs0j.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Red Bull TV",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/4YIBApo.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "SPOTV",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/lSjJSce.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "SPOTV 2",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/jZOVF6X.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Soccer Channel",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/aUrEAaS.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Sportstars",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/qBAL0XG.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Sportstars 2",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/JcuzM3D.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Spoops tv",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/ztDcwl8.png",
+    "locked": false
+  },
+  {
+    "name": "TNT Sports 1",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/J4JWgPx.png",
+    "locked": false
+  },
+  {
+    "name": "TNT Sports 2",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/Hp393XI.png",
+    "locked": false
+  },
+  {
+    "name": "TNT Sports 3",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/Pb4cL6K.png",
+    "locked": false
+  },
+  {
+    "name": "TNT SPORTS 4",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/E2UhO3Q.png",
+    "locked": false
+  },
+  {
+    "name": "Tap Sports",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/npVjW8c.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Tennis Channel",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/yD2mBPi.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "TRACE Sport Stars",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/lTjXUym.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "W-Sport",
+    "category": "Sports",
+    "logo_url": "https://warningfm.github.io/v3/img/UOVkwef.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Animal Planet 🇻🇳",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/JLMBNgX.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Animal Planet (NITRO)",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/JLMBNgX.png",
+    "locked": false
+  },
+  {
+    "name": "BBC Earth",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/U4aTRX9.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "CGTN Documentary",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/vCe26fV.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Crime Investigation",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/gdy1nf8.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Curiosity Now",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/MRwgwUL.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Curiosity Animales",
+    "category": "Knowledge",
+    "logo_url": "https://i.imgur.com/bK3r8mk.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Discovery Asia",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/XIY8A94.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Discovery Channel",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/7QX6p0Y.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "DMAX",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/NGHlb2H.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Global Trekker",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/gItczMc.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "History",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/Roz7rC6.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "INWILD",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/VZS5v61.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Love Nature Asia",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/CYSadHU.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Love Nature 4K",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/dD7kjTY.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Nature Time",
+    "category": "Knowledge",
+    "logo_url": "https://i.imgur.com/1M72vsb.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Outdoor Channel",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/S4WzUS4.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Smithsonian Channel",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/xR2QgyB.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "WildEarth",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/Mu3QRrg.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Wild Planet",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img//4Ujac1d.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Wonder",
+    "category": "Knowledge",
+    "logo_url": "https://warningfm.github.io/v3/img/p7w8wS3.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Music TV",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/HVxfWbC.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Music Information Channel",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/R3BrQZs.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Vevo Pop",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/v4SmMTF.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Show Champion",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/ykKFwyL.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Trace Urban",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/vXXXOgR.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "9XM",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/IegHeFa.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "B4U Music",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/hs5BcvD.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Desi Channel",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/0Ia4QDr.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Music India",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/6ggO0cA.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "YRF Music",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/0T5hxls.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Zoom",
+    "category": "Music",
+    "logo_url": "https://warningfm.github.io/v3/img/aoglGdo.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Action Hollywood Movies",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/NoCJFNZ.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "AXN Asia",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/9DGEGou.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "CinemaWorld HD",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/BX9LiTV.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "CCM",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/jEuIgGn.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Celestial Movies (V+)",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/Mvkq14Y.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Hits HD",
+    "category": "Movies",
+    "logo_url": "https://cdn4.mbahnunungonline.net/img/XzBueQe.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Hits Movies",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/dgCIcym.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "HITS Now",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/ogZe5NB.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "KIX",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/puD2me6.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Lotusmacau Prd",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/5TlTvkF.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Miramax Movie Channel",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/DRiQ52b.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Movies Now",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/KHAo8B5.png",
+    "locked": false
+  },
+  {
+    "name": "MN+",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/1T0PV8D.png",
+    "locked": false
+  },
+  {
+    "name": "MNX",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/9I1Bf1T.png",
+    "locked": false
+  },
+  {
+    "name": "Moviesphere by Lionsgate",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/gzZWT2i.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "MovieSphere",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/HZy4U9O.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Romedy Now",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/fJykevo.png",
+    "locked": false
+  },
+  {
+    "name": "Rock Action",
+    "category": "Movies",
+    "logo_url": "https://cdn4.mbahnunungonline.net/img/2nL0VGi.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "ROCK Entertainment",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/8uoL1CE.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Sony One Hits Action",
+    "category": "Movies",
+    "logo_url": "https://i.imgur.com/Sn1sDsI.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "TapAction Flix HD",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/1MEkxfg.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Tapmovies Hd",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/ArkjNd6.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Thrill",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/VrGgBYv.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "tvN Movies",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/R28vFlE.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Universal Movies",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/1xTbYeW.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Warner TV",
+    "category": "Movies",
+    "logo_url": "https://warningfm.github.io/v3/img/PZ8lqc9.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "HBO HD",
+    "category": "HBO GO",
+    "logo_url": "https://warningfm.github.io/v3/img/hLz0pZB.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Cinemax HD",
+    "category": "HBO GO",
+    "logo_url": "https://warningfm.github.io/v3/img/rm0OM2S.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Al Jazeera English",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/qN7tAxd.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "ABC Australia HD",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/ej7zCju.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Astro Awani",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/vklYc3t.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Bloomberg",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/Oc9UzY2.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "BBC News",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/WE97898.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "CNA",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/7A8gMAC.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "CNBC Asia",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/CnrebpZ.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "CNN",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/ayKzgdJ.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "DW (English)",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/9QWn2m8.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Euronews HD",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/SrXdxZU.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "France24",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/6bTkXjf.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "NHK World Japan",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/qcs0OUq.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "NHK World Premium",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/mcLMewe.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "TRT World",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/PWecmJu.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "IDX",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/UzUDWu4.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Sindo News TV",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/Q0z325e.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "AlJazeera Arabic",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/K1dURC4.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Al Arabiya",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/yTG6Ui5.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Skynews Arabiya",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/5YOVjn5.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "WION",
+    "category": "News",
+    "logo_url": "https://warningfm.github.io/v3/img/Fq7axtv.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "FashionTV Asia",
+    "category": "Fashion",
+    "logo_url": "https://warningfm.github.io/v3/img/XUaoKru.png",
+    "locked": false
+  },
+  {
+    "name": "FashionTV Original",
+    "category": "Fashion",
+    "logo_url": "https://warningfm.github.io/v3/img/PYCg6E5.png",
+    "locked": false
+  },
+  {
+    "name": "FashionTV Midnight Secrets",
+    "category": "Fashion",
+    "logo_url": "https://warningfm.github.io/v3/img/GItM7p0.png",
+    "locked": false
+  },
+  {
+    "name": "FashionTV Czech&Slovak",
+    "category": "Fashion",
+    "logo_url": "https://warningfm.github.io/v3/img/WgpUMS1.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "World Fashion Channel",
+    "category": "Fashion",
+    "logo_url": "https://warningfm.github.io/v3/img/vwVUqaK.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Fashion One",
+    "category": "Fashion",
+    "logo_url": "https://warningfm.github.io/v3/img/j0Btob9.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Global Fashion Channel",
+    "category": "Fashion",
+    "logo_url": "https://warningfm.github.io/v3/img/5l7L9uV.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Kaloopy",
+    "category": "Adult Lifestyle & Interests",
+    "logo_url": "https://warningfm.github.io/v3/img/HpO0YOa.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "MiamiTV Fashion",
+    "category": "Adult Lifestyle & Interests",
+    "logo_url": "https://warningfm.github.io/v3/img/Ee3IxRV.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "MiamiTV",
+    "category": "Adult Lifestyle & Interests",
+    "logo_url": "https://warningfm.github.io/v3/img/HIKRfAK.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Miami TV Jenny Live",
+    "category": "Adult Lifestyle & Interests",
+    "logo_url": "https://d3wo5wojvuv7l.cloudfront.net/t_square_limited_480/images.spreaker.com/original/d6c2f000f1b5b6f4de5924d52968850a.jpg?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Emily Bloom - amazing girl",
+    "category": "Adult Lifestyle & Interests",
+    "logo_url": "https://warningfm.github.io/v3/img/xlvTnKs.png",
+    "locked": false
+  },
+  {
+    "name": "RTB Aneka",
+    "category": "🇧🇳 Brunai",
+    "logo_url": "https://warningfm.github.io/v3/img/f3bUhSJ.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "RTB Sukmaindera",
+    "category": "🇧🇳 Brunai",
+    "logo_url": "https://warningfm.github.io/v3/img/E5PCi2s.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Colors HD",
+    "category": "🇮🇳 Hindi",
+    "logo_url": "https://warningfm.github.io/v3/img/OMSOIVq.png?v=8.8.4.4",
+    "locked": false
+  },
+  {
+    "name": "B4U Movies",
+    "category": "🇮🇳 Hindi",
+    "logo_url": "https://warningfm.github.io/v3/img/CcRnIm9.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Sony MAX",
+    "category": "🇮🇳 Hindi",
+    "logo_url": "https://warningfm.github.io/v3/img/pDpoFGF.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Z Bioskop",
+    "category": "🇮🇳 Hindi",
+    "logo_url": "https://warningfm.github.io/v3/img/t8KHrAe.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Z Bollywood",
+    "category": "🇮🇳 Hindi",
+    "logo_url": "https://warningfm.github.io/v3/img/8RckLVA.png?v=8.8.4.4",
+    "locked": false
+  },
+  {
+    "name": "Z Cinema HD",
+    "category": "🇮🇳 Hindi",
+    "logo_url": "https://warningfm.github.io/v3/img/lfJZsIq.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Z TV",
+    "category": "🇮🇳 Hindi",
+    "logo_url": "https://warningfm.github.io/v3/img/hLTssci.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "&TV International",
+    "category": "🇮🇳 Hindi",
+    "logo_url": "https://warningfm.github.io/v3/img/BURmeug.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "&Pictures HD",
+    "category": "🇮🇳 Hindi",
+    "logo_url": "https://warningfm.github.io/v3/img/OYN1cD3.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Zing",
+    "category": "🇮🇳 Hindi",
+    "logo_url": "https://warningfm.github.io/v3/img/vlDAixM.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Arirang TV HD",
+    "category": "🇰🇷 Korengan",
+    "logo_url": "https://warningfm.github.io/v3/img/IhPBfcH.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "KBS World HD",
+    "category": "🇰🇷 Korengan",
+    "logo_url": "https://warningfm.github.io/v3/img/wyJL52q.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Kplus",
+    "category": "🇰🇷 Korengan",
+    "logo_url": "https://warningfm.github.io/v3/img/uwUXO4D.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "tvN",
+    "category": "🇰🇷 Korengan",
+    "logo_url": "https://warningfm.github.io/v3/img/QycjHmC.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Channel News Asia HD",
+    "category": "🇸🇬 Singapore",
+    "logo_url": "https://warningfm.github.io/v3/img/7A8gMAC.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Channel 5",
+    "category": "🇸🇬 Singapore",
+    "logo_url": "https://warningfm.github.io/v3/img/pUFVKo8.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Channel 8",
+    "category": "🇸🇬 Singapore",
+    "logo_url": "https://warningfm.github.io/v3/img/6KZAQ9Z.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Channel U",
+    "category": "🇸🇬 Singapore",
+    "logo_url": "https://warningfm.github.io/v3/img/1YC0WmK.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Suria",
+    "category": "🇸🇬 Singapore",
+    "logo_url": "https://warningfm.github.io/v3/img/tcr1Eef.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Vasantham",
+    "category": "🇸🇬 Singapore",
+    "logo_url": "https://warningfm.github.io/v3/img/wFp4cXP.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "HGTV",
+    "category": "Nz",
+    "logo_url": "https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/7ln9bxKLUYx7i79iVBSREP/3728559763d31ce1a9484fb68db96ddc/Logo_Images_-_default.png",
+    "locked": false
+  },
+  {
+    "name": "CNN Headlines International",
+    "category": "Nz",
+    "logo_url": "https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/5xPXSNCtJNBngNLKZBGLXU/d3fa23fd249dd7c195fe69df9a49961a/Logo_Images_-_default.png",
+    "locked": false
+  },
+  {
+    "name": "Moviesphere by Lionsgate",
+    "category": "Nz",
+    "logo_url": "https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/4mdrvR6alGKw4BOn2sOnso/efe1f352f9ac767b86ed3ca3a1af2b62/Logo_Images_default.png",
+    "locked": false
+  },
+  {
+    "name": "Below Deck Vault",
+    "category": "Nz",
+    "logo_url": "https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/5Z2Ys82fuOd44NeA08xHcn/d5a345204a1bee6ff31f52bc85b0b593/Logo.png",
+    "locked": false
+  },
+  {
+    "name": "MythBusters",
+    "category": "Nz",
+    "logo_url": "https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/7IE0yWc4kkOAOZD1Y2w9x6/c950f41e60d2d136c3a3bb4f6dd281f6/Logo_Images_-_default.png",
+    "locked": false
+  },
+  {
+    "name": "Warner Bros TV True Crime",
+    "category": "Nz",
+    "logo_url": "https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/1gHJMQllMFrDalQ3o1yiBd/b223fc44c242254ebcda81101698527a/Logo_-_default.png",
+    "locked": false
+  },
+  {
+    "name": "Warner Bros TV Paranormal",
+    "category": "Nz",
+    "logo_url": "https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/6fSJzwOG5r7dfPc2uP4n7m/1e3923f6869c29300e3d76597c341282/Logo_Images_-_default.png",
+    "locked": false
+  },
+  {
+    "name": "Warner Bros TV Motorheads",
+    "category": "Nz",
+    "logo_url": "https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/laHWrOWVIUsYpUq2F7y0r/900f30b379ffadcdd49ea43ff83dc3d9/Logo_Images_-_default.png",
+    "locked": false
+  },
+  {
+    "name": "Warner Bros TV Deadliest Catch",
+    "category": "Nz",
+    "logo_url": "https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/4sdV9uGhLQRMYrBdMtGTNs/15a364e6a26ee48cff2979fa9f90bf51/Logo_-_default.png",
+    "locked": false
+  },
+  {
+    "name": "Warner Bros TV House Hunters",
+    "category": "Nz",
+    "logo_url": "https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/7lHULtKhOa2XUCfUvXAvL5/23ce1169fbdbda0a219f6af3211b73eb/Logo_Images_-_default.png",
+    "locked": false
+  },
+  {
+    "name": "SCTV",
+    "category": "Dens.tv",
+    "logo_url": "https://warningfm.github.io/v3/img/TYpz6Yv.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Indosiar",
+    "category": "Dens.tv",
+    "logo_url": "https://warningfm.github.io/v3/img/CiYAcVe.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "MOJI",
+    "category": "Dens.tv",
+    "logo_url": "https://warningfm.github.io/v3/img/sSAf4Kz.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "TVOne",
+    "category": "Dens.tv",
+    "logo_url": "https://warningfm.github.io/v3/img/UqGSTVT.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "BTV",
+    "category": "Dens.tv",
+    "logo_url": "https://warningfm.github.io/v3/img/borDppE.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Berita Satu",
+    "category": "Dens.tv",
+    "logo_url": "https://i.imgur.com/yNapY0t.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "MDTV",
+    "category": "Dens.tv",
+    "logo_url": "https://warningfm.github.io/v3/img/3HN0wFp.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Kompas TV",
+    "category": "Dens.tv",
+    "logo_url": "https://warningfm.github.io/v3/img/Dksg1b8.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Metro TV HD",
+    "category": "Dens.tv",
+    "logo_url": "https://warningfm.github.io/v3/img/cjgZtZy.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "RTV",
+    "category": "Dens.tv",
+    "logo_url": "https://warningfm.github.io/v3/img/4AsK6aP.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "Asia One News",
+    "category": "Dens.tv",
+    "logo_url": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796789733_tvchannels_v1.jpg?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Radio Bintang Tenggara",
+    "category": "📻 Radio",
+    "logo_url": "https://cdn-profiles.tunein.com/s162395/images/logog.png?t=1717516876000",
+    "locked": false
+  },
+  {
+    "name": "Radio Suara Banyuwangi",
+    "category": "📻 Radio",
+    "logo_url": "https://static.mytuner.mobi/media/tvos_radios/528/suara-banyuwangi.cba7aa74.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "mbah nunung online",
+    "category": "📻 Radio",
+    "logo_url": "https://cdn4.mbahnunungonline.net/img/nn-Cover.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Radio Suara Soneta",
+    "category": "📻 Radio",
+    "logo_url": "https://static.mytuner.mobi/media/tvos_radios/35cgxzahyytq.jpeg?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Radio GBS FM",
+    "category": "📻 Radio",
+    "logo_url": "https://cdn1.mbahnunungonline.net/img/uruc4a9.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Radio Blambangan FM",
+    "category": "📻 Radio",
+    "logo_url": "https://i.imgur.com/53Xy7Fy.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Radio FAJAR FM",
+    "category": "📻 Radio",
+    "logo_url": "https://cdn4.mbahnunungonline.net/img/97D2jzM.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Tombo Waras FM",
+    "category": "📻 Radio",
+    "logo_url": "https://warningfm.github.io/v3/img/93cFv35.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "VIS FM Banyuwangi",
+    "category": "📻 Radio",
+    "logo_url": "https://i.imgur.com/F4ZhQvc.jpg?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Karimata FM",
+    "category": "📻 Radio",
+    "logo_url": "https://cdn1.mbahnunungonline.net/img/XKHOnjp.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Radio Suara Giri",
+    "category": "📻 Radio",
+    "logo_url": "https://is5-ssl.mzstatic.com/image/thumb/Purple124/v4/aa/89/db/aa89dbeb-9d47-5ce9-3e43-5fcad5b39e88/source/512x512bb.jpg?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Radio Wijaya FM",
+    "category": "📻 Radio",
+    "logo_url": "https://play-lh.googleusercontent.com/lqL9LpAzgfNtKTtu6ssAwzroILPe_2BcNq0_utmTMhP8W08ZRDIk_myIxpay9qmwJg=w240-h480?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Elshinta FM",
+    "category": "📻 Radio",
+    "logo_url": "https://cdn1.mbahnunungonline.net/img/67rOSQv.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "Sonora FM",
+    "category": "📻 Radio",
+    "logo_url": "https://cdn1.mbahnunungonline.net/img/QSihv0u.png?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "I Swara",
+    "category": "📻 Radio",
+    "logo_url": "https://static2.mytuner.mobi/media/tvos_radios/938/iswara-jakarta.3c482bf1.jpg?v=1.0.0.1",
+    "locked": false
+  },
+  {
+    "name": "RCTI",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/5aGd5Nc.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "MNCTV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "GTV",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/kkQGC04.png?v=1.1.1.1",
+    "locked": false
+  },
+  {
+    "name": "iNews",
+    "category": "🇮🇩 Nasional",
+    "logo_url": "https://warningfm.github.io/v3/img/M7OFrvF.png?v=1.0.0.1",
+    "locked": false
+  }
+]
