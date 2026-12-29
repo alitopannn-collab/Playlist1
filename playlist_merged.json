@@ -59,13 +59,12 @@
       "headers": "",
       "drm_id": "",
       "backup_streams": [
-        
         {
           "stream_url": "https://cdnjktcyber05.transvision.co.id/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/TU5DVFY/manifest.mpd?device_id=8N1tvotdNcGgkefyKwxBw0FGsgF0iIfs2rxp5daEkAMn1opXTQ",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
           "referer": "https://www.cubmu.com/",
           "headers": "{\"Origin\": \"https://www.cubmu.com\"}",
-          "drm_id": "drm_1"
+          "drm_id": "drm_2"
         }
       ]
     },
@@ -672,20 +671,12 @@
       "name": "SIN PO TV",
       "category": "🇮🇩 Nasional",
       "logo_url": "https://warningfm.github.io/v3/img/sL29R2J.png?v=1.0.0.1",
-      "stream_url": "https://vidsemar.pages.dev/terraluna3/19046.mpd",
-      "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-      "referer": "https://www.vidio.com/",
+      "stream_url": "https://nextgenz.my.id/event/pidio/play.mpd?id=19046&type=dash",
+      "user_agent": "",
+      "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": " ",
-          "user_agent": "Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36",
-          "referer": "https://www.vidio.com/",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
+      "backup_streams": []
     },
     {
       "name": "VTV",
@@ -1206,20 +1197,12 @@
       "name": "Oxygen TV",
       "category": "Entertainment",
       "logo_url": "https://i.imgur.com/nA3Okzz.png?v=1.0.0.1",
-      "stream_url": "https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "stream_url": "https://gist.githubusercontent.com/warningfm/f951716f1dfd96d4480dbdad6a000eeb/raw/7df80d7bfc51ecd8fcdb0143731afde18c3af839/oxygen.m3u8",
+      "user_agent": "",
       "referer": "",
       "headers": "",
       "drm_id": "",
-      "backup_streams": [
-        {
-          "stream_url": " ",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-          "referer": "",
-          "headers": "",
-          "drm_id": ""
-        }
-      ]
+      "backup_streams": []
     },
     {
       "name": "TLC Asia",
