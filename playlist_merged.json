@@ -2911,61 +2911,6 @@
       "backup_streams": []
     },
     {
-      "name": "Kaloopy",
-      "category": "Adult Lifestyle & Interests",
-      "logo_url": "https://warningfm.github.io/v3/img/HpO0YOa.png?v=1.0.0.1",
-      "stream_url": "https://khano.nng.cloudns.us/live/m3u8/fs/2f760b7cf8286be.m3u8",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "MiamiTV Fashion",
-      "category": "Adult Lifestyle & Interests",
-      "logo_url": "https://warningfm.github.io/v3/img/Ee3IxRV.png?v=1.0.0.1",
-      "stream_url": "https://khano.nng.cloudns.us/live/m3u8/fs/801a98b42276bac.m3u8",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "MiamiTV",
-      "category": "Adult Lifestyle & Interests",
-      "logo_url": "https://warningfm.github.io/v3/img/HIKRfAK.png?v=1.0.0.1",
-      "stream_url": "https://webstream.miamitv.com/miamitv/_definst_/miamitv1/chunklist_w1389427214.m3u8",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Miami TV Jenny Live",
-      "category": "Adult Lifestyle & Interests",
-      "logo_url": "https://d3wo5wojvuv7l.cloudfront.net/t_square_limited_480/images.spreaker.com/original/d6c2f000f1b5b6f4de5924d52968850a.jpg?v=1.0.0.1",
-      "stream_url": "https://webstream.miamitv.com/JennyLive/_definst_/JennyLive/playlist.m3u8",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Emily Bloom - amazing girl",
-      "category": "Adult Lifestyle & Interests",
-      "logo_url": "https://warningfm.github.io/v3/img/xlvTnKs.png",
-      "stream_url": "https://cdn.nng.cloudns.us/live/m3u8/Mov/cfe184c83cd7ef3.m3u8",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
       "name": "RTB Aneka",
       "category": "🇧🇳 Brunai",
       "logo_url": "https://warningfm.github.io/v3/img/f3bUhSJ.png?v=1.1.1.1",
