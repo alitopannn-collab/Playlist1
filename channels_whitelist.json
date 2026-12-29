@@ -684,6 +684,94 @@
     "locked": false
   },
   {
+    "name": "TNT Sports 1 HD UK",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/2889.png",
+    "locked": true,
+    "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport1.m3u8",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "referer": "",
+    "headers": "",
+    "drm_id": ""
+  },
+  {
+    "name": "TNT Sports 2 HD UK",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/2890.png",
+    "locked": true,
+    "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport2.m3u8",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "referer": "",
+    "headers": "",
+    "drm_id": ""
+  },
+  {
+    "name": "TNT Sports 3 HD UK",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/3560.png",
+    "locked": true,
+    "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport3.m3u8",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "referer": "",
+    "headers": "",
+    "drm_id": ""
+  },
+  {
+    "name": "TNT Sports 4 HD UK",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/3560.png",
+    "locked": true,
+    "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport4.m3u8",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "referer": "",
+    "headers": "",
+    "drm_id": ""
+  },
+  {
+    "name": "TNT Sports FHD UK",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/2889.png",
+    "locked": true,
+    "stream_url": "http://88b9da48.kazmazpaz.ru/iptv/Q3DW57VGFFQMKZ/2505/index.m3u8",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "referer": "",
+    "headers": "",
+    "drm_id": ""
+  },
+  {
+    "name": "MONOMAX SPORTS",
+    "category": "TNT & EuroSport",
+    "logo_url": "https://i.imgur.com/mRhtasR.png",
+    "locked": true,
+    "stream_url": "https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd",
+    "user_agent": "ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1",
+    "referer": "",
+    "headers": "",
+    "drm_id": ""
+  },
+  {
+    "name": "EuroSport 1 NL",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/5883.png",
+    "locked": true,
+    "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosportr.m3u8",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "referer": "",
+    "headers": "",
+    "drm_id": ""
+  },
+  {
+    "name": "EuroSport 2 NL",
+    "category": "TNT & EuroSport",
+    "logo_url": "http://epg.one/img/5883.png",
+    "locked": true,
+    "stream_url": "https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosportr2.m3u8",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "referer": "",
+    "headers": "",
+    "drm_id": ""
+  },
+  {
     "name": "Animal Planet 🇻🇳",
     "category": "Knowledge",
     "logo_url": "https://warningfm.github.io/v3/img/JLMBNgX.png?v=1.0.0.1",
