@@ -1312,6 +1312,17 @@
       "backup_streams": []
     },
     {
+      "name": "Food Network",
+      "category": "Lifestyle",
+      "logo_url": "https://warningfm.github.io/v3/img/t7gOZKa.png?v=1.0.0.1",
+      "stream_url": "https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/330-aW5zZXJ0LWNoLXNjdGUzNQ/live.mpd",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
       "name": "HGTV HD",
       "category": "Lifestyle",
       "logo_url": "https://warningfm.github.io/v3/img/7G9jZCQ.png?v=1.0.0.1",
