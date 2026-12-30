@@ -3016,6 +3016,17 @@
       "backup_streams": []
     },
     {
+      "name": "B4U Movies",
+      "category": "🇮🇳 Hindi",
+      "logo_url": "https://warningfm.github.io/v3/img/CcRnIm9.png?v=1.0.0.1",
+      "stream_url": "https://cdn.pishow.tv/ott/live/419/master.m3u8",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
       "name": "Sony MAX",
       "category": "🇮🇳 Hindi",
       "logo_url": "https://warningfm.github.io/v3/img/pDpoFGF.png?v=1.0.0.1",
