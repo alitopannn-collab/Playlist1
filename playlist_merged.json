@@ -3751,6 +3751,17 @@
       "backup_streams": []
     },
     {
+      "name": "Radio Wijaya FM",
+      "category": "📻 Radio",
+      "logo_url": "https://play-lh.googleusercontent.com/lqL9LpAzgfNtKTtu6ssAwzroILPe_2BcNq0_utmTMhP8W08ZRDIk_myIxpay9qmwJg=w240-h480?v=1.0.0.1",
+      "stream_url": "http://wijayafm.onlivestreaming.net:9880/stream",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
       "name": "Elshinta FM",
       "category": "📻 Radio",
       "logo_url": "https://cdn1.mbahnunungonline.net/img/67rOSQv.png?v=1.0.0.1",
