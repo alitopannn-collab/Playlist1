@@ -14,7 +14,7 @@ OUTPUT_FILE = "playlist_merged.json"
 SOURCES = [
     "https://raw.githubusercontent.com/warningfm/project/refs/heads/main/vs1.m3u", 
    # "https://raw.githubusercontent.com/bang-joe/update/main/Playlist",
-   # "https://raw.githubusercontent.com/apistech/project/refs/heads/main/IndihomeTV.m3u",
+    "https://raw.githubusercontent.com/apistech/project/refs/heads/main/IndihomeTV.m3u",
    # "https://raw.githubusercontent.com/dhasap/dhanytv/main/dhanytv.m3u",
    # "https://iptv-org.github.io/iptv/countries/id.m3u",
 ]
