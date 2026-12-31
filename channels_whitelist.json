@@ -1552,116 +1552,26 @@
     "locked": false
   },
   {
-    "name": "Radio Bintang Tenggara",
-    "category": "📻 Radio",
-    "logo_url": "https://cdn-profiles.tunein.com/s162395/images/logog.png?t=1717516876000",
-    "locked": false
-  },
-  {
-    "name": "Radio Suara Banyuwangi",
-    "category": "📻 Radio",
-    "logo_url": "https://static.mytuner.mobi/media/tvos_radios/528/suara-banyuwangi.cba7aa74.png?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "mbah nunung online",
-    "category": "📻 Radio",
-    "logo_url": "https://cdn4.mbahnunungonline.net/img/nn-Cover.png?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "Radio Suara Soneta",
-    "category": "📻 Radio",
-    "logo_url": "https://static.mytuner.mobi/media/tvos_radios/35cgxzahyytq.jpeg?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "Radio GBS FM",
-    "category": "📻 Radio",
-    "logo_url": "https://cdn1.mbahnunungonline.net/img/uruc4a9.png?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "Radio Blambangan FM",
-    "category": "📻 Radio",
-    "logo_url": "https://i.imgur.com/53Xy7Fy.png?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "Radio FAJAR FM",
-    "category": "📻 Radio",
-    "logo_url": "https://cdn4.mbahnunungonline.net/img/97D2jzM.png?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "Tombo Waras FM",
-    "category": "📻 Radio",
-    "logo_url": "https://warningfm.github.io/v3/img/93cFv35.png?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "VIS FM Banyuwangi",
-    "category": "📻 Radio",
-    "logo_url": "https://i.imgur.com/F4ZhQvc.jpg?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "Karimata FM",
-    "category": "📻 Radio",
-    "logo_url": "https://cdn1.mbahnunungonline.net/img/XKHOnjp.png?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "Radio Suara Giri",
-    "category": "📻 Radio",
-    "logo_url": "https://is5-ssl.mzstatic.com/image/thumb/Purple124/v4/aa/89/db/aa89dbeb-9d47-5ce9-3e43-5fcad5b39e88/source/512x512bb.jpg?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "Radio Wijaya FM",
-    "category": "📻 Radio",
-    "logo_url": "https://play-lh.googleusercontent.com/lqL9LpAzgfNtKTtu6ssAwzroILPe_2BcNq0_utmTMhP8W08ZRDIk_myIxpay9qmwJg=w240-h480?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "Elshinta FM",
-    "category": "📻 Radio",
-    "logo_url": "https://cdn1.mbahnunungonline.net/img/67rOSQv.png?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "Sonora FM",
-    "category": "📻 Radio",
-    "logo_url": "https://cdn1.mbahnunungonline.net/img/QSihv0u.png?v=1.0.0.1",
-    "locked": false
-  },
-  {
-    "name": "I Swara",
-    "category": "📻 Radio",
-    "logo_url": "https://static2.mytuner.mobi/media/tvos_radios/938/iswara-jakarta.3c482bf1.jpg?v=1.0.0.1",
-    "locked": false
-  },
-  {
     "name": "RCTI",
-    "category": "🇮🇩 Nasional",
+    "category": "Nasional",
     "logo_url": "https://warningfm.github.io/v3/img/5aGd5Nc.png?v=1.1.1.1",
     "locked": false
   },
   {
     "name": "MNCTV",
-    "category": "🇮🇩 Nasional",
+    "category": "Nasional",
     "logo_url": "https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",
     "locked": false
   },
   {
     "name": "GTV",
-    "category": "🇮🇩 Nasional",
+    "category": "Nasional",
     "logo_url": "https://warningfm.github.io/v3/img/kkQGC04.png?v=1.1.1.1",
     "locked": false
   },
   {
     "name": "iNews",
-    "category": "🇮🇩 Nasional",
+    "category": "Nasional",
     "logo_url": "https://warningfm.github.io/v3/img/M7OFrvF.png?v=1.0.0.1",
     "locked": false
   }
