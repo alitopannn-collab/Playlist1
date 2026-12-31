@@ -29,7 +29,7 @@
   "channels": [
     {
       "name": "RCTI",
-      "category": "🇮🇩 Nasional",
+      "category": "Nasional",
       "logo_url": "https://warningfm.github.io/v3/img/5aGd5Nc.png?v=1.1.1.1",
       "stream_url": "https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
@@ -51,7 +51,7 @@
     },
     {
       "name": "MNCTV",
-      "category": "🇮🇩 Nasional",
+      "category": "Nasional",
       "logo_url": "https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",
       "stream_url": "https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
@@ -186,7 +186,7 @@
     },
     {
       "name": "GTV",
-      "category": "🇮🇩 Nasional",
+      "category": "Nasional",
       "logo_url": "https://warningfm.github.io/v3/img/kkQGC04.png?v=1.1.1.1",
       "stream_url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
@@ -337,7 +337,7 @@
     },
     {
       "name": "iNews",
-      "category": "🇮🇩 Nasional",
+      "category": "Nasional",
       "logo_url": "https://warningfm.github.io/v3/img/M7OFrvF.png?v=1.0.0.1",
       "stream_url": "https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
@@ -3641,173 +3641,8 @@
       "backup_streams": []
     },
     {
-      "name": "Radio Bintang Tenggara",
-      "category": "📻 Radio",
-      "logo_url": "https://cdn-profiles.tunein.com/s162395/images/logog.png?t=1717516876000",
-      "stream_url": "http://live.bintangtenggarafm.com:4070/rbtfm",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Radio Suara Banyuwangi",
-      "category": "📻 Radio",
-      "logo_url": "https://static.mytuner.mobi/media/tvos_radios/528/suara-banyuwangi.cba7aa74.png?v=1.0.0.1",
-      "stream_url": "http://a7.alhastream.com:5423/radio?type=https&amp;nocache=377274",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "mbah nunung online",
-      "category": "📻 Radio",
-      "logo_url": "https://cdn4.mbahnunungonline.net/img/nn-Cover.png?v=1.0.0.1",
-      "stream_url": "http://scure.streaming.id:8000/mbahnunungonline",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Radio Suara Soneta",
-      "category": "📻 Radio",
-      "logo_url": "https://static.mytuner.mobi/media/tvos_radios/35cgxzahyytq.jpeg?v=1.0.0.1",
-      "stream_url": "https://a2.siar.us:8250/radio.mp3",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Radio GBS FM",
-      "category": "📻 Radio",
-      "logo_url": "https://cdn1.mbahnunungonline.net/img/uruc4a9.png?v=1.0.0.1",
-      "stream_url": "http://s7.alhastream.com:8090/radio?1609467814144",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Radio Blambangan FM",
-      "category": "📻 Radio",
-      "logo_url": "https://i.imgur.com/53Xy7Fy.png?v=1.0.0.1",
-      "stream_url": "https://radio.banyuwangikab.go.id/live",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Radio FAJAR FM",
-      "category": "📻 Radio",
-      "logo_url": "https://cdn4.mbahnunungonline.net/img/97D2jzM.png?v=1.0.0.1",
-      "stream_url": "https://s2.free-shoutcast.com/stream/18206/;stream.mp3?98ab8f",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Tombo Waras FM",
-      "category": "📻 Radio",
-      "logo_url": "https://warningfm.github.io/v3/img/93cFv35.png?v=1.0.0.1",
-      "stream_url": "https://stream.zeno.fm/uv0krbzgszpvv",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "VIS FM Banyuwangi",
-      "category": "📻 Radio",
-      "logo_url": "https://i.imgur.com/F4ZhQvc.jpg?v=1.0.0.1",
-      "stream_url": "https://b.alhastream.com:5115/radio",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Karimata FM",
-      "category": "📻 Radio",
-      "logo_url": "https://cdn1.mbahnunungonline.net/img/XKHOnjp.png?v=1.0.0.1",
-      "stream_url": "https://s3.alhastream.com:8440/karimatafm",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Radio Suara Giri",
-      "category": "📻 Radio",
-      "logo_url": "https://is5-ssl.mzstatic.com/image/thumb/Purple124/v4/aa/89/db/aa89dbeb-9d47-5ce9-3e43-5fcad5b39e88/source/512x512bb.jpg?v=1.0.0.1",
-      "stream_url": "https://azuracast.suzananet.com/radio/8010/radio",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Radio Wijaya FM",
-      "category": "📻 Radio",
-      "logo_url": "https://play-lh.googleusercontent.com/lqL9LpAzgfNtKTtu6ssAwzroILPe_2BcNq0_utmTMhP8W08ZRDIk_myIxpay9qmwJg=w240-h480?v=1.0.0.1",
-      "stream_url": "http://wijayafm.onlivestreaming.net:9880/stream",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Elshinta FM",
-      "category": "📻 Radio",
-      "logo_url": "https://cdn1.mbahnunungonline.net/img/67rOSQv.png?v=1.0.0.1",
-      "stream_url": "https://stream-ssl.arenastreaming.com:8000/jakarta",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "Sonora FM",
-      "category": "📻 Radio",
-      "logo_url": "https://cdn1.mbahnunungonline.net/img/QSihv0u.png?v=1.0.0.1",
-      "stream_url": "https://sonora-radio.arenastreaming.com/8130/stream",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
-      "name": "I Swara",
-      "category": "📻 Radio",
-      "logo_url": "https://static2.mytuner.mobi/media/tvos_radios/938/iswara-jakarta.3c482bf1.jpg?v=1.0.0.1",
-      "stream_url": "http://stream.radiojar.com/4ywdgup3bnzuv",
-      "user_agent": "",
-      "referer": "",
-      "headers": "",
-      "drm_id": "",
-      "backup_streams": []
-    },
-    {
       "name": "RCTI",
-      "category": "🇮🇩 Nasional",
+      "category": "Nasional",
       "logo_url": "https://warningfm.github.io/v3/img/5aGd5Nc.png?v=1.1.1.1",
       "stream_url": "https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
@@ -3818,7 +3653,7 @@
     },
     {
       "name": "MNCTV",
-      "category": "🇮🇩 Nasional",
+      "category": "Nasional",
       "logo_url": "https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",
       "stream_url": "https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
@@ -3837,7 +3672,7 @@
     },
     {
       "name": "GTV",
-      "category": "🇮🇩 Nasional",
+      "category": "Nasional",
       "logo_url": "https://warningfm.github.io/v3/img/kkQGC04.png?v=1.1.1.1",
       "stream_url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
@@ -3870,7 +3705,7 @@
     },
     {
       "name": "iNews",
-      "category": "🇮🇩 Nasional",
+      "category": "Nasional",
       "logo_url": "https://warningfm.github.io/v3/img/M7OFrvF.png?v=1.0.0.1",
       "stream_url": "https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
