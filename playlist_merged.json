@@ -3137,6 +3137,17 @@
       "backup_streams": []
     },
     {
+      "name": "KBS World HD",
+      "category": "🇰🇷 Korengan",
+      "logo_url": "https://warningfm.github.io/v3/img/wyJL52q.png?v=1.0.0.1",
+      "stream_url": "https://freem3u.xyz/api/live/play.m3u8?vid=213",
+      "user_agent": "",
+      "referer": "",
+      "headers": "",
+      "drm_id": "",
+      "backup_streams": []
+    },
+    {
       "name": "Kplus",
       "category": "🇰🇷 Korengan",
       "logo_url": "https://warningfm.github.io/v3/img/uwUXO4D.png?v=1.1.1.1",
