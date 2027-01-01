@@ -53,7 +53,7 @@
       "name": "MNCTV",
       "category": "Nasional",
       "logo_url": "https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",
-      "stream_url": "https://rctiplus.dopaminetv.my.id/rctiplus/mnctv/redirect.m3u8",
+      "stream_url": "https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
       "referer": "https://www.rctiplus.com/",
       "headers": "",
