@@ -15,7 +15,7 @@
     "name": "MNCTV",
     "category": "🇮🇩 Nasional",
     "logo_url": "https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",
-    "locked": false
+    "locked": true
   },
   {
     "name": "ANTV",
@@ -1561,7 +1561,7 @@
     "name": "MNCTV",
     "category": "Nasional",
     "logo_url": "https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",
-    "locked": false
+    "locked": true
   },
   {
     "name": "GTV",
